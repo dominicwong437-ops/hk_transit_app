@@ -1,0 +1,3290 @@
+{
+  "version": 1,
+  "landmarks": [
+    {
+      "id": "hkia",
+      "nameZh": "香港國際機場 (一號客運大樓)",
+      "nameEn": "Hong Kong International Airport T1",
+      "district": "赤鱲角",
+      "districtEn": "Chek Lap Kok",
+      "tag": "交通樞紐",
+      "lat": 22.3135,
+      "lng": 113.9367,
+      "aliases": [
+        "機場",
+        "airport",
+        "hkia",
+        "一號客運大樓",
+        "terminal 1"
+      ]
+    },
+    {
+      "id": "wekowloon",
+      "nameZh": "香港西九龍高鐵站",
+      "nameEn": "Hong Kong West Kowloon Station",
+      "district": "西九龍",
+      "districtEn": "West Kowloon",
+      "tag": "交通樞紐",
+      "lat": 22.3037,
+      "lng": 114.1649,
+      "aliases": [
+        "高鐵站",
+        "西九龍站",
+        "west kowloon",
+        "hsr",
+        "high speed rail"
+      ]
+    },
+    {
+      "id": "hzmb",
+      "nameZh": "港珠澳大橋香港口岸",
+      "nameEn": "HZMB Hong Kong Port",
+      "district": "大嶼山",
+      "districtEn": "Lantau",
+      "tag": "口岸",
+      "lat": 22.3161,
+      "lng": 113.9507,
+      "aliases": [
+        "港珠澳大橋",
+        "大橋口岸",
+        "hzmb",
+        "macau bridge"
+      ]
+    },
+    {
+      "id": "shenzhenbay",
+      "nameZh": "深圳灣口岸",
+      "nameEn": "Shenzhen Bay Port",
+      "district": "元朗",
+      "districtEn": "Yuen Long",
+      "tag": "口岸",
+      "lat": 22.5038,
+      "lng": 113.9445,
+      "aliases": [
+        "深圳灣",
+        "szb",
+        "shenzhen bay"
+      ]
+    },
+    {
+      "id": "heungyuenwai",
+      "nameZh": "香園圍口岸 (蓮塘口岸)",
+      "nameEn": "Heung Yuen Wai Control Point",
+      "district": "打鼓嶺",
+      "districtEn": "Ta Kwu Ling",
+      "tag": "口岸",
+      "lat": 22.5536,
+      "lng": 114.1526,
+      "aliases": [
+        "香園圍",
+        "蓮塘",
+        "liantang",
+        "hyw"
+      ]
+    },
+    {
+      "id": "lokmachau_spur",
+      "nameZh": "落馬洲支線口岸 (福田口岸)",
+      "nameEn": "Lok Ma Chau Spur Line Control Point (Futian)",
+      "district": "元朗",
+      "districtEn": "Yuen Long",
+      "tag": "口岸",
+      "lat": 22.5146,
+      "lng": 114.0657,
+      "aliases": [
+        "福田口岸",
+        "落馬洲",
+        "futian",
+        "lmc"
+      ]
+    },
+    {
+      "id": "lowu_port",
+      "nameZh": "羅湖口岸",
+      "nameEn": "Lo Wu Control Point",
+      "district": "北區",
+      "districtEn": "North District",
+      "tag": "口岸",
+      "lat": 22.5283,
+      "lng": 114.1133,
+      "aliases": [
+        "羅湖",
+        "luohu",
+        "lo wu"
+      ]
+    },
+    {
+      "id": "huanggang_lmc",
+      "nameZh": "新田皇崗口岸轉車站",
+      "nameEn": "San Tin Public Transport Interchange (Huanggang)",
+      "district": "元朗",
+      "districtEn": "Yuen Long",
+      "tag": "口岸",
+      "lat": 22.5008,
+      "lng": 114.0736,
+      "aliases": [
+        "皇崗口岸",
+        "新田皇巴站",
+        "huanggang",
+        "san tin"
+      ]
+    },
+    {
+      "id": "central_piers",
+      "nameZh": "中環碼頭 (天星及離島碼頭)",
+      "nameEn": "Central Ferry Piers",
+      "district": "中環",
+      "districtEn": "Central",
+      "tag": "交通樞紐",
+      "lat": 22.2869,
+      "lng": 114.1605,
+      "aliases": [
+        "中環天星碼頭",
+        "離島碼頭",
+        "central pier"
+      ]
+    },
+    {
+      "id": "tst_star_ferry",
+      "nameZh": "尖沙咀天星碼頭",
+      "nameEn": "Tsim Sha Tsui Star Ferry Pier",
+      "district": "尖沙咀",
+      "districtEn": "Tsim Sha Tsui",
+      "tag": "交通樞紐",
+      "lat": 22.2938,
+      "lng": 114.1687,
+      "aliases": [
+        "天星碼頭",
+        "五支旗桿",
+        "star ferry",
+        "tst pier"
+      ]
+    },
+    {
+      "id": "hk_macau_ferry",
+      "nameZh": "港澳碼頭 (信德中心)",
+      "nameEn": "Hong Kong-Macau Ferry Terminal (Shun Tak Centre)",
+      "district": "上環",
+      "districtEn": "Sheung Wan",
+      "tag": "交通樞紐",
+      "lat": 22.2882,
+      "lng": 114.1518,
+      "aliases": [
+        "信德中心",
+        "上環碼頭",
+        "shun tak",
+        "macau ferry"
+      ]
+    },
+    {
+      "id": "china_ferry_terminal",
+      "nameZh": "中港城 (中國客運碼頭)",
+      "nameEn": "China Hong Kong City (China Ferry Terminal)",
+      "district": "尖沙咀",
+      "districtEn": "Tsim Sha Tsui",
+      "tag": "交通樞紐",
+      "lat": 22.2994,
+      "lng": 114.1676,
+      "aliases": [
+        "中港城",
+        "china ferry terminal",
+        "cft"
+      ]
+    },
+    {
+      "id": "kaitak_cruise",
+      "nameZh": "啟德郵輪碼頭",
+      "nameEn": "Kai Tak Cruise Terminal",
+      "district": "啟德",
+      "districtEn": "Kai Tak",
+      "tag": "交通樞紐",
+      "lat": 22.3065,
+      "lng": 114.2128,
+      "aliases": [
+        "郵輪碼頭",
+        "cruise terminal"
+      ]
+    },
+    {
+      "id": "wanchai_ferry",
+      "nameZh": "灣仔碼頭",
+      "nameEn": "Wan Chai Ferry Pier",
+      "district": "灣仔",
+      "districtEn": "Wan Chai",
+      "tag": "交通樞紐",
+      "lat": 22.2845,
+      "lng": 114.1757,
+      "aliases": [
+        "灣仔天星碼頭",
+        "wanchai pier"
+      ]
+    },
+    {
+      "id": "northpoint_ferry",
+      "nameZh": "北角碼頭",
+      "nameEn": "North Point Ferry Pier",
+      "district": "北角",
+      "districtEn": "North Point",
+      "tag": "交通樞紐",
+      "lat": 22.2934,
+      "lng": 114.2005,
+      "aliases": [
+        "北角渡輪碼頭"
+      ]
+    },
+    {
+      "id": "hung_hom_ferry",
+      "nameZh": "紅磡碼頭",
+      "nameEn": "Hung Hom Ferry Pier",
+      "district": "紅磡",
+      "districtEn": "Hung Hom",
+      "tag": "交通樞紐",
+      "lat": 22.3007,
+      "lng": 114.1886,
+      "aliases": [
+        "紅磡南道碼頭"
+      ]
+    },
+    {
+      "id": "tun_mun_ferry",
+      "nameZh": "屯門碼頭",
+      "nameEn": "Tuen Mun Ferry Pier",
+      "district": "屯門",
+      "districtEn": "Tuen Mun",
+      "tag": "交通樞紐",
+      "lat": 22.3718,
+      "lng": 113.966,
+      "aliases": [
+        "海翠花園"
+      ]
+    },
+    {
+      "id": "sai_kung_pier",
+      "nameZh": "西貢公眾碼頭 (西貢市中心)",
+      "nameEn": "Sai Kung Public Pier & Town Centre",
+      "district": "西貢",
+      "districtEn": "Sai Kung",
+      "tag": "景點",
+      "lat": 22.3816,
+      "lng": 114.2731,
+      "aliases": [
+        "西貢",
+        "西貢海濱",
+        "sai kung"
+      ]
+    },
+    {
+      "id": "aberdeen_centre",
+      "nameZh": "香港仔中心",
+      "nameEn": "Aberdeen Centre",
+      "district": "香港仔",
+      "districtEn": "Aberdeen",
+      "tag": "商場",
+      "lat": 22.2484,
+      "lng": 114.1553,
+      "aliases": [
+        "香港仔",
+        "aberdeen"
+      ]
+    },
+    {
+      "id": "ifc",
+      "nameZh": "國際金融中心商場 (IFC)",
+      "nameEn": "IFC Mall (International Finance Centre)",
+      "district": "中環",
+      "districtEn": "Central",
+      "tag": "商場",
+      "lat": 22.2853,
+      "lng": 114.1581,
+      "aliases": [
+        "ifc",
+        "國金",
+        "two ifc",
+        "one ifc"
+      ]
+    },
+    {
+      "id": "landmark_central",
+      "nameZh": "置地廣場",
+      "nameEn": "LANDMARK Central",
+      "district": "中環",
+      "districtEn": "Central",
+      "tag": "商場",
+      "lat": 22.2814,
+      "lng": 114.1579,
+      "aliases": [
+        "置地",
+        "landmark"
+      ]
+    },
+    {
+      "id": "central_market",
+      "nameZh": "中環街市",
+      "nameEn": "Central Market",
+      "district": "中環",
+      "districtEn": "Central",
+      "tag": "商場",
+      "lat": 22.2841,
+      "lng": 114.1548,
+      "aliases": [
+        "中環半山扶手電梯",
+        "mid-levels escalator"
+      ]
+    },
+    {
+      "id": "pmq",
+      "nameZh": "PMQ 元創方",
+      "nameEn": "PMQ (Police Married Quarters)",
+      "district": "中環",
+      "districtEn": "Central",
+      "tag": "景點",
+      "lat": 22.2834,
+      "lng": 114.1518,
+      "aliases": [
+        "元創方",
+        "pmq",
+        "soho",
+        "荷李活道"
+      ]
+    },
+    {
+      "id": "taikwun",
+      "nameZh": "大館 (前中區警署)",
+      "nameEn": "Tai Kwun",
+      "district": "中環",
+      "districtEn": "Central",
+      "tag": "景點",
+      "lat": 22.2814,
+      "lng": 114.1541,
+      "aliases": [
+        "大館",
+        "tai kwun"
+      ]
+    },
+    {
+      "id": "lan_kwai_fong",
+      "nameZh": "蘭桂坊",
+      "nameEn": "Lan Kwai Fong",
+      "district": "中環",
+      "districtEn": "Central",
+      "tag": "景點",
+      "lat": 22.2809,
+      "lng": 114.1557,
+      "aliases": [
+        "lkf",
+        "中環蘭桂坊"
+      ]
+    },
+    {
+      "id": "hk_obs_wheel",
+      "nameZh": "香港摩天輪",
+      "nameEn": "Hong Kong Observation Wheel",
+      "district": "中環",
+      "districtEn": "Central",
+      "tag": "景點",
+      "lat": 22.2855,
+      "lng": 114.1619,
+      "aliases": [
+        "摩天輪",
+        "中環海濱",
+        "ferris wheel"
+      ]
+    },
+    {
+      "id": "city_hall",
+      "nameZh": "香港大會堂",
+      "nameEn": "Hong Kong City Hall",
+      "district": "中環",
+      "districtEn": "Central",
+      "tag": "文娛",
+      "lat": 22.2822,
+      "lng": 114.1616,
+      "aliases": [
+        "大會堂",
+        "city hall"
+      ]
+    },
+    {
+      "id": "hsbc_hq",
+      "nameZh": "匯豐總行大廈",
+      "nameEn": "HSBC Main Building",
+      "district": "中環",
+      "districtEn": "Central",
+      "tag": "商業",
+      "lat": 22.2801,
+      "lng": 114.1594,
+      "aliases": [
+        "匯豐總行",
+        "皇后像廣場",
+        "hsbc"
+      ]
+    },
+    {
+      "id": "boc_tower",
+      "nameZh": "中銀大廈",
+      "nameEn": "Bank of China Tower",
+      "district": "中環",
+      "districtEn": "Central",
+      "tag": "商業",
+      "lat": 22.2793,
+      "lng": 114.1615,
+      "aliases": [
+        "中銀大廈",
+        "boc"
+      ]
+    },
+    {
+      "id": "cheung_kong_center",
+      "nameZh": "長江集團中心",
+      "nameEn": "Cheung Kong Center",
+      "district": "中環",
+      "districtEn": "Central",
+      "tag": "商業",
+      "lat": 22.2796,
+      "lng": 114.1604,
+      "aliases": [
+        "長江中心",
+        "ckc"
+      ]
+    },
+    {
+      "id": "hk_park",
+      "nameZh": "香港公園",
+      "nameEn": "Hong Kong Park",
+      "district": "金鐘",
+      "districtEn": "Admiralty",
+      "tag": "景點",
+      "lat": 22.2772,
+      "lng": 114.1613,
+      "aliases": [
+        "茶具文物館"
+      ]
+    },
+    {
+      "id": "peak_tram_lower",
+      "nameZh": "山頂纜車總站 (花園道)",
+      "nameEn": "Peak Tram Lower Terminus (Garden Road)",
+      "district": "中環",
+      "districtEn": "Central",
+      "tag": "景點",
+      "lat": 22.2777,
+      "lng": 114.1591,
+      "aliases": [
+        "山頂纜車",
+        "花園道纜車站",
+        "peak tram"
+      ]
+    },
+    {
+      "id": "victoria_peak",
+      "nameZh": "太平山頂 (凌霄閣)",
+      "nameEn": "Victoria Peak (Peak Tower)",
+      "district": "山頂",
+      "districtEn": "The Peak",
+      "tag": "景點",
+      "lat": 22.2711,
+      "lng": 114.1499,
+      "aliases": [
+        "山頂",
+        "凌霄閣",
+        "山頂廣場",
+        "the peak",
+        "peak tower"
+      ]
+    },
+    {
+      "id": "pacific_place",
+      "nameZh": "太古廣場",
+      "nameEn": "Pacific Place",
+      "district": "金鐘",
+      "districtEn": "Admiralty",
+      "tag": "商場",
+      "lat": 22.2775,
+      "lng": 114.1653,
+      "aliases": [
+        "pp",
+        "金鐘太古廣場"
+      ]
+    },
+    {
+      "id": "tamar_cgo",
+      "nameZh": "政府總部 (添馬公園)",
+      "nameEn": "Central Government Offices (Tamar Park)",
+      "district": "金鐘",
+      "districtEn": "Admiralty",
+      "tag": "商業",
+      "lat": 22.2806,
+      "lng": 114.1656,
+      "aliases": [
+        "政總",
+        "添馬公園",
+        "立法會",
+        "tamar",
+        "cgo",
+        "legco"
+      ]
+    },
+    {
+      "id": "high_court",
+      "nameZh": "高等法院",
+      "nameEn": "High Court of Hong Kong",
+      "district": "金鐘",
+      "districtEn": "Admiralty",
+      "tag": "商業",
+      "lat": 22.2781,
+      "lng": 114.1636,
+      "aliases": [
+        "高院",
+        "high court"
+      ]
+    },
+    {
+      "id": "hkcec",
+      "nameZh": "香港會議展覽中心 (會展)",
+      "nameEn": "Hong Kong Convention and Exhibition Centre (HKCEC)",
+      "district": "灣仔",
+      "districtEn": "Wan Chai",
+      "tag": "文娛",
+      "lat": 22.2833,
+      "lng": 114.1731,
+      "aliases": [
+        "會展",
+        "金紫荊廣場",
+        "hkcec",
+        "golden bauhinia"
+      ]
+    },
+    {
+      "id": "lee_tung_avenue",
+      "nameZh": "利東街 (囍帖街)",
+      "nameEn": "Lee Tung Avenue",
+      "district": "灣仔",
+      "districtEn": "Wan Chai",
+      "tag": "商場",
+      "lat": 22.2757,
+      "lng": 114.1718,
+      "aliases": [
+        "利東街",
+        "囍帖街"
+      ]
+    },
+    {
+      "id": "hopewell_centre",
+      "nameZh": "合和中心 (合和商場)",
+      "nameEn": "Hopewell Centre / Hopewell Mall",
+      "district": "灣仔",
+      "districtEn": "Wan Chai",
+      "tag": "商場",
+      "lat": 22.2747,
+      "lng": 114.1716,
+      "aliases": [
+        "合和中心",
+        "合和商場",
+        "hopewell"
+      ]
+    },
+    {
+      "id": "wanchai_computer",
+      "nameZh": "灣仔電腦城",
+      "nameEn": "Wanchai Computer Centre",
+      "district": "灣仔",
+      "districtEn": "Wan Chai",
+      "tag": "商場",
+      "lat": 22.2775,
+      "lng": 114.1733,
+      "aliases": [
+        "灣仔電腦城"
+      ]
+    },
+    {
+      "id": "southorn_stadium",
+      "nameZh": "修頓場館",
+      "nameEn": "Southorn Stadium",
+      "district": "灣仔",
+      "districtEn": "Wan Chai",
+      "tag": "文娛",
+      "lat": 22.2768,
+      "lng": 114.1722,
+      "aliases": [
+        "修頓",
+        "修頓球場",
+        "southorn"
+      ]
+    },
+    {
+      "id": "hkapa",
+      "nameZh": "香港演藝學院",
+      "nameEn": "Hong Kong Academy for Performing Arts (HKAPA)",
+      "district": "灣仔",
+      "districtEn": "Wan Chai",
+      "tag": "文娛",
+      "lat": 22.2804,
+      "lng": 114.1686,
+      "aliases": [
+        "演藝學院",
+        "hkapa"
+      ]
+    },
+    {
+      "id": "central_plaza_wc",
+      "nameZh": "中環廣場",
+      "nameEn": "Central Plaza",
+      "district": "灣仔",
+      "districtEn": "Wan Chai",
+      "tag": "商業",
+      "lat": 22.28,
+      "lng": 114.1739,
+      "aliases": [
+        "灣仔中環廣場"
+      ]
+    },
+    {
+      "id": "immigration_tower_wc",
+      "nameZh": "入境事務大樓 (灣仔政府大樓)",
+      "nameEn": "Immigration Tower / Wanchai Tower",
+      "district": "灣仔",
+      "districtEn": "Wan Chai",
+      "tag": "商業",
+      "lat": 22.2794,
+      "lng": 114.1728,
+      "aliases": [
+        "稅務大樓",
+        "區域法院",
+        "revenue tower"
+      ]
+    },
+    {
+      "id": "times_square",
+      "nameZh": "時代廣場",
+      "nameEn": "Times Square",
+      "district": "銅鑼灣",
+      "districtEn": "Causeway Bay",
+      "tag": "商場",
+      "lat": 22.2782,
+      "lng": 114.1822,
+      "aliases": [
+        "時代",
+        "銅鑼灣時代廣場",
+        "cwb times square"
+      ]
+    },
+    {
+      "id": "sogo_cwb",
+      "nameZh": "崇光百貨 (SOGO 銅鑼灣)",
+      "nameEn": "SOGO Causeway Bay",
+      "district": "銅鑼灣",
+      "districtEn": "Causeway Bay",
+      "tag": "商場",
+      "lat": 22.2804,
+      "lng": 114.1844,
+      "aliases": [
+        "sogo",
+        "崇光",
+        "cwb sogo"
+      ]
+    },
+    {
+      "id": "hysan_place",
+      "nameZh": "希慎廣場",
+      "nameEn": "Hysan Place",
+      "district": "銅鑼灣",
+      "districtEn": "Causeway Bay",
+      "tag": "商場",
+      "lat": 22.2799,
+      "lng": 114.1837,
+      "aliases": [
+        "希慎",
+        "誠品銅鑼灣"
+      ]
+    },
+    {
+      "id": "lee_gardens",
+      "nameZh": "利園區 (利園一期)",
+      "nameEn": "Lee Gardens",
+      "district": "銅鑼灣",
+      "districtEn": "Causeway Bay",
+      "tag": "商場",
+      "lat": 22.2782,
+      "lng": 114.1846,
+      "aliases": [
+        "利園",
+        "lee garden"
+      ]
+    },
+    {
+      "id": "windsor_house",
+      "nameZh": "皇室堡",
+      "nameEn": "Windsor House",
+      "district": "銅鑼灣",
+      "districtEn": "Causeway Bay",
+      "tag": "商場",
+      "lat": 22.2804,
+      "lng": 114.1865,
+      "aliases": [
+        "皇室堡",
+        "windsor"
+      ]
+    },
+    {
+      "id": "wtc_cwb",
+      "nameZh": "世貿中心 (wwwtc mall)",
+      "nameEn": "World Trade Centre (wwwtc mall)",
+      "district": "銅鑼灣",
+      "districtEn": "Causeway Bay",
+      "tag": "商場",
+      "lat": 22.2817,
+      "lng": 114.1844,
+      "aliases": [
+        "世貿中心",
+        "wtc",
+        "wwwtc"
+      ]
+    },
+    {
+      "id": "fashion_walk",
+      "nameZh": "Fashion Walk 名店坊",
+      "nameEn": "Fashion Walk",
+      "district": "銅鑼灣",
+      "districtEn": "Causeway Bay",
+      "tag": "商場",
+      "lat": 22.2809,
+      "lng": 114.1856,
+      "aliases": [
+        "名店坊",
+        "百德新街"
+      ]
+    },
+    {
+      "id": "victoria_park",
+      "nameZh": "維多利亞公園 (維園)",
+      "nameEn": "Victoria Park",
+      "district": "銅鑼灣",
+      "districtEn": "Causeway Bay",
+      "tag": "景點",
+      "lat": 22.2824,
+      "lng": 114.189,
+      "aliases": [
+        "維園"
+      ]
+    },
+    {
+      "id": "central_library",
+      "nameZh": "香港中央圖書館",
+      "nameEn": "Hong Kong Central Library",
+      "district": "銅鑼灣",
+      "districtEn": "Causeway Bay",
+      "tag": "文娛",
+      "lat": 22.2798,
+      "lng": 114.1895,
+      "aliases": [
+        "中央圖書館"
+      ]
+    },
+    {
+      "id": "hk_stadium",
+      "nameZh": "香港大球場",
+      "nameEn": "Hong Kong Stadium",
+      "district": "掃桿埔",
+      "districtEn": "So Kon Po",
+      "tag": "文娛",
+      "lat": 22.2728,
+      "lng": 114.1885,
+      "aliases": [
+        "大球場",
+        "掃桿埔"
+      ]
+    },
+    {
+      "id": "happy_valley_rc",
+      "nameZh": "跑馬地馬場",
+      "nameEn": "Happy Valley Racecourse",
+      "district": "跑馬地",
+      "districtEn": "Happy Valley",
+      "tag": "景點",
+      "lat": 22.2726,
+      "lng": 114.1818,
+      "aliases": [
+        "跑馬地",
+        "happy valley"
+      ]
+    },
+    {
+      "id": "harbour_north",
+      "nameZh": "北角匯 (Harbour North)",
+      "nameEn": "Harbour North",
+      "district": "北角",
+      "districtEn": "North Point",
+      "tag": "商場",
+      "lat": 22.2923,
+      "lng": 114.2007,
+      "aliases": [
+        "北角匯"
+      ]
+    },
+    {
+      "id": "taikoo_place",
+      "nameZh": "太古坊",
+      "nameEn": "Taikoo Place",
+      "district": "鰂魚涌",
+      "districtEn": "Quarry Bay",
+      "tag": "商業",
+      "lat": 22.287,
+      "lng": 114.2116,
+      "aliases": [
+        "one island east",
+        "港島東中心"
+      ]
+    },
+    {
+      "id": "cityplaza",
+      "nameZh": "太古城中心",
+      "nameEn": "Cityplaza (Taikoo Shing)",
+      "district": "太古",
+      "districtEn": "Tai Koo",
+      "tag": "商場",
+      "lat": 22.2862,
+      "lng": 114.2175,
+      "aliases": [
+        "太古城",
+        "taikoo shing"
+      ]
+    },
+    {
+      "id": "kornhill_plaza",
+      "nameZh": "康怡廣場 (AEON 太古)",
+      "nameEn": "Kornhill Plaza",
+      "district": "太古",
+      "districtEn": "Tai Koo",
+      "tag": "商場",
+      "lat": 22.284,
+      "lng": 114.2165,
+      "aliases": [
+        "康怡",
+        "aeon太古"
+      ]
+    },
+    {
+      "id": "paradise_mall",
+      "nameZh": "杏花新城",
+      "nameEn": "Paradise Mall (Heng Fa Chuen)",
+      "district": "杏花邨",
+      "districtEn": "Heng Fa Chuen",
+      "tag": "商場",
+      "lat": 22.2769,
+      "lng": 114.2398,
+      "aliases": [
+        "杏花邨",
+        "heng fa chuen"
+      ]
+    },
+    {
+      "id": "island_resort",
+      "nameZh": "藍灣廣場 (藍灣半島)",
+      "nameEn": "Island Resort Mall (Siu Sai Wan)",
+      "district": "小西灣",
+      "districtEn": "Siu Sai Wan",
+      "tag": "商場",
+      "lat": 22.2661,
+      "lng": 114.2504,
+      "aliases": [
+        "藍灣半島",
+        "小西灣"
+      ]
+    },
+    {
+      "id": "westwood",
+      "nameZh": "西寶城 (The Westwood)",
+      "nameEn": "The Westwood",
+      "district": "石塘咀 / 堅尼地城",
+      "districtEn": "Kennedy Town",
+      "tag": "商場",
+      "lat": 22.2861,
+      "lng": 114.1332,
+      "aliases": [
+        "西寶城",
+        "寶翠園",
+        "belchers"
+      ]
+    },
+    {
+      "id": "cyberport",
+      "nameZh": "數碼港",
+      "nameEn": "Cyberport",
+      "district": "薄扶林",
+      "districtEn": "Pok Fu Lam",
+      "tag": "商業",
+      "lat": 22.261,
+      "lng": 114.1303,
+      "aliases": [
+        "數碼港商場",
+        "cyberport arcade"
+      ]
+    },
+    {
+      "id": "the_southside",
+      "nameZh": "THE SOUTHSIDE 商場",
+      "nameEn": "THE SOUTHSIDE (Wong Chuk Hang)",
+      "district": "黃竹坑",
+      "districtEn": "Wong Chuk Hang",
+      "tag": "商場",
+      "lat": 22.2485,
+      "lng": 114.1684,
+      "aliases": [
+        "southside",
+        "港島南岸",
+        "黃竹坑商場"
+      ]
+    },
+    {
+      "id": "ocean_park",
+      "nameZh": "香港海洋公園",
+      "nameEn": "Ocean Park Hong Kong",
+      "district": "黃竹坑",
+      "districtEn": "Wong Chuk Hang",
+      "tag": "景點",
+      "lat": 22.2467,
+      "lng": 114.1757,
+      "aliases": [
+        "海洋公園",
+        "ocean park"
+      ]
+    },
+    {
+      "id": "water_world",
+      "nameZh": "海洋公園水上樂園",
+      "nameEn": "Water World Ocean Park",
+      "district": "大樹灣",
+      "districtEn": "Tai Shue Wan",
+      "tag": "景點",
+      "lat": 22.2389,
+      "lng": 114.1695,
+      "aliases": [
+        "水上樂園",
+        "water world"
+      ]
+    },
+    {
+      "id": "south_horizons",
+      "nameZh": "海怡廣場 (海怡半島)",
+      "nameEn": "Marina Square (South Horizons)",
+      "district": "鴨脷洲",
+      "districtEn": "Ap Lei Chau",
+      "tag": "屋苑",
+      "lat": 22.2429,
+      "lng": 114.149,
+      "aliases": [
+        "海怡",
+        "鴨脷洲",
+        "ap lei chau"
+      ]
+    },
+    {
+      "id": "repulse_bay",
+      "nameZh": "淺水灣海灘 (The Pulse)",
+      "nameEn": "Repulse Bay Beach",
+      "district": "淺水灣",
+      "districtEn": "Repulse Bay",
+      "tag": "景點",
+      "lat": 22.2367,
+      "lng": 114.1973,
+      "aliases": [
+        "淺水灣",
+        "the pulse"
+      ]
+    },
+    {
+      "id": "stanley_market",
+      "nameZh": "赤柱市集",
+      "nameEn": "Stanley Market",
+      "district": "赤柱",
+      "districtEn": "Stanley",
+      "tag": "景點",
+      "lat": 22.2187,
+      "lng": 114.2116,
+      "aliases": [
+        "赤柱",
+        "stanley"
+      ]
+    },
+    {
+      "id": "stanley_plaza",
+      "nameZh": "赤柱廣場 (美利樓)",
+      "nameEn": "Stanley Plaza / Murray House",
+      "district": "赤柱",
+      "districtEn": "Stanley",
+      "tag": "商場",
+      "lat": 22.2189,
+      "lng": 114.2091,
+      "aliases": [
+        "美利樓",
+        "murray house"
+      ]
+    },
+    {
+      "id": "shek_o",
+      "nameZh": "石澳泳灘",
+      "nameEn": "Shek O Beach",
+      "district": "石澳",
+      "districtEn": "Shek O",
+      "tag": "景點",
+      "lat": 22.2309,
+      "lng": 114.252,
+      "aliases": [
+        "石澳",
+        "shek o"
+      ]
+    },
+    {
+      "id": "harbour_city",
+      "nameZh": "海港城 (海運大廈)",
+      "nameEn": "Harbour City (Ocean Terminal)",
+      "district": "尖沙咀",
+      "districtEn": "Tsim Sha Tsui",
+      "tag": "商場",
+      "lat": 22.2952,
+      "lng": 114.1688,
+      "aliases": [
+        "廣東道",
+        "海運大廈",
+        "harbour city",
+        "canton road",
+        "tst"
+      ]
+    },
+    {
+      "id": "k11_musea",
+      "nameZh": "K11 MUSEA (星光大道)",
+      "nameEn": "K11 MUSEA & Avenue of Stars",
+      "district": "尖沙咀",
+      "districtEn": "Tsim Sha Tsui",
+      "tag": "商場",
+      "lat": 22.2943,
+      "lng": 114.1743,
+      "aliases": [
+        "k11",
+        "星光大道",
+        "musea",
+        "維港文化匯",
+        "avenue of stars"
+      ]
+    },
+    {
+      "id": "k11_art_mall",
+      "nameZh": "K11 購物藝術館",
+      "nameEn": "K11 Art Mall",
+      "district": "尖沙咀",
+      "districtEn": "Tsim Sha Tsui",
+      "tag": "商場",
+      "lat": 22.2976,
+      "lng": 114.1736,
+      "aliases": [
+        "k11 art mall",
+        "河內道"
+      ]
+    },
+    {
+      "id": "isquare",
+      "nameZh": "iSQUARE 國際廣場",
+      "nameEn": "iSQUARE",
+      "district": "尖沙咀",
+      "districtEn": "Tsim Sha Tsui",
+      "tag": "商場",
+      "lat": 22.2967,
+      "lng": 114.172,
+      "aliases": [
+        "isquare",
+        "國際廣場",
+        "重慶大廈",
+        "chungking"
+      ]
+    },
+    {
+      "id": "the_one",
+      "nameZh": "The ONE 商場",
+      "nameEn": "The ONE",
+      "district": "尖沙咀",
+      "districtEn": "Tsim Sha Tsui",
+      "tag": "商場",
+      "lat": 22.2997,
+      "lng": 114.1725,
+      "aliases": [
+        "the one"
+      ]
+    },
+    {
+      "id": "mira_place",
+      "nameZh": "美麗華廣場 (Mira Place)",
+      "nameEn": "Mira Place",
+      "district": "尖沙咀",
+      "districtEn": "Tsim Sha Tsui",
+      "tag": "商場",
+      "lat": 22.3008,
+      "lng": 114.1723,
+      "aliases": [
+        "美麗華",
+        "mira",
+        "諾士佛臺",
+        "knutsford"
+      ]
+    },
+    {
+      "id": "hk_cultural_centre",
+      "nameZh": "香港文化中心",
+      "nameEn": "Hong Kong Cultural Centre",
+      "district": "尖沙咀",
+      "districtEn": "Tsim Sha Tsui",
+      "tag": "文娛",
+      "lat": 22.2939,
+      "lng": 114.1703,
+      "aliases": [
+        "文化中心",
+        "鐘樓"
+      ]
+    },
+    {
+      "id": "hk_space_museum",
+      "nameZh": "香港太空館",
+      "nameEn": "Hong Kong Space Museum",
+      "district": "尖沙咀",
+      "districtEn": "Tsim Sha Tsui",
+      "tag": "文娛",
+      "lat": 22.2943,
+      "lng": 114.1719,
+      "aliases": [
+        "太空館",
+        "space museum"
+      ]
+    },
+    {
+      "id": "hk_art_museum",
+      "nameZh": "香港藝術館 (HKMoA)",
+      "nameEn": "Hong Kong Museum of Art (HKMoA)",
+      "district": "尖沙咀",
+      "districtEn": "Tsim Sha Tsui",
+      "tag": "文娛",
+      "lat": 22.2934,
+      "lng": 114.1722,
+      "aliases": [
+        "藝術館",
+        "hkmoa"
+      ]
+    },
+    {
+      "id": "hk_science_museum",
+      "nameZh": "香港科學館",
+      "nameEn": "Hong Kong Science Museum",
+      "district": "尖沙咀東",
+      "districtEn": "Tsim Sha Tsui East",
+      "tag": "文娛",
+      "lat": 22.301,
+      "lng": 114.1774,
+      "aliases": [
+        "科學館",
+        "science museum"
+      ]
+    },
+    {
+      "id": "hk_history_museum",
+      "nameZh": "香港歷史博物館",
+      "nameEn": "Hong Kong Museum of History",
+      "district": "尖沙咀東",
+      "districtEn": "Tsim Sha Tsui East",
+      "tag": "文娛",
+      "lat": 22.3019,
+      "lng": 114.1773,
+      "aliases": [
+        "歷史博物館",
+        "history museum"
+      ]
+    },
+    {
+      "id": "kowloon_park",
+      "nameZh": "九龍公園",
+      "nameEn": "Kowloon Park",
+      "district": "尖沙咀",
+      "districtEn": "Tsim Sha Tsui",
+      "tag": "景點",
+      "lat": 22.3,
+      "lng": 114.1703,
+      "aliases": [
+        "九龍公園",
+        "清真寺"
+      ]
+    },
+    {
+      "id": "m_plus",
+      "nameZh": "M+ 博物館 (西九文化區)",
+      "nameEn": "M+ Museum (West Kowloon)",
+      "district": "西九龍",
+      "districtEn": "West Kowloon",
+      "tag": "文娛",
+      "lat": 22.301,
+      "lng": 114.1592,
+      "aliases": [
+        "m+",
+        "西九",
+        "wkcd"
+      ]
+    },
+    {
+      "id": "hk_palace_museum",
+      "nameZh": "香港故宮文化博物館",
+      "nameEn": "Hong Kong Palace Museum",
+      "district": "西九龍",
+      "districtEn": "West Kowloon",
+      "tag": "文娛",
+      "lat": 22.3015,
+      "lng": 114.1553,
+      "aliases": [
+        "故宮",
+        "西九故宮",
+        "palace museum"
+      ]
+    },
+    {
+      "id": "wk_art_park",
+      "nameZh": "西九藝術公園",
+      "nameEn": "West Kowloon Art Park",
+      "district": "西九龍",
+      "districtEn": "West Kowloon",
+      "tag": "景點",
+      "lat": 22.3005,
+      "lng": 114.1568,
+      "aliases": [
+        "藝術公園",
+        "西九文化區"
+      ]
+    },
+    {
+      "id": "xiqu_centre",
+      "nameZh": "戲曲中心",
+      "nameEn": "Xiqu Centre",
+      "district": "西九龍",
+      "districtEn": "West Kowloon",
+      "tag": "文娛",
+      "lat": 22.3025,
+      "lng": 114.1674,
+      "aliases": [
+        "戲曲中心",
+        "xiqu"
+      ]
+    },
+    {
+      "id": "elements",
+      "nameZh": "圓方商場 (ELEMENTS / ICC)",
+      "nameEn": "ELEMENTS / ICC Sky100",
+      "district": "九龍站",
+      "districtEn": "Kowloon Station",
+      "tag": "商場",
+      "lat": 22.3048,
+      "lng": 114.1615,
+      "aliases": [
+        "圓方",
+        "icc",
+        "天際100",
+        "elements",
+        "sky100"
+      ]
+    },
+    {
+      "id": "hk_coliseum",
+      "nameZh": "香港體育館 (紅館)",
+      "nameEn": "Hong Kong Coliseum",
+      "district": "紅磡",
+      "districtEn": "Hung Hom",
+      "tag": "文娛",
+      "lat": 22.3013,
+      "lng": 114.1818,
+      "aliases": [
+        "紅館",
+        "紅磡體育館",
+        "coliseum"
+      ]
+    },
+    {
+      "id": "whampoa_garden",
+      "nameZh": "黃埔天地 (黃埔號)",
+      "nameEn": "Wonderful Worlds of Whampoa",
+      "district": "黃埔",
+      "districtEn": "Whampoa",
+      "tag": "商場",
+      "lat": 22.3045,
+      "lng": 114.1904,
+      "aliases": [
+        "黃埔",
+        "黃埔花園",
+        "whampoa"
+      ]
+    },
+    {
+      "id": "temple_street",
+      "nameZh": "廟街夜市",
+      "nameEn": "Temple Street Night Market",
+      "district": "佐敦 / 油麻地",
+      "districtEn": "Jordan / Yau Ma Tei",
+      "tag": "景點",
+      "lat": 22.3065,
+      "lng": 114.1701,
+      "aliases": [
+        "廟街",
+        "temple street"
+      ]
+    },
+    {
+      "id": "langham_place",
+      "nameZh": "朗豪坊",
+      "nameEn": "Langham Place",
+      "district": "旺角",
+      "districtEn": "Mong Kok",
+      "tag": "商場",
+      "lat": 22.3183,
+      "lng": 114.1686,
+      "aliases": [
+        "朗豪坊商場",
+        "langham",
+        "mk"
+      ]
+    },
+    {
+      "id": "moko",
+      "nameZh": "MOKO 新世紀廣場",
+      "nameEn": "MOKO Grand Century Place",
+      "district": "旺角東",
+      "districtEn": "Mong Kok East",
+      "tag": "商場",
+      "lat": 22.3227,
+      "lng": 114.1726,
+      "aliases": [
+        "moko",
+        "新世紀廣場"
+      ]
+    },
+    {
+      "id": "ladies_market",
+      "nameZh": "女人街 (通菜街)",
+      "nameEn": "Ladies Market (Tung Choi Street)",
+      "district": "旺角",
+      "districtEn": "Mong Kok",
+      "tag": "景點",
+      "lat": 22.3188,
+      "lng": 114.1704,
+      "aliases": [
+        "通菜街",
+        "ladies market"
+      ]
+    },
+    {
+      "id": "sneakers_street",
+      "nameZh": "波鞋街 (花園街)",
+      "nameEn": "Sneakers Street (Fa Yuen Street)",
+      "district": "旺角",
+      "districtEn": "Mong Kok",
+      "tag": "景點",
+      "lat": 22.3186,
+      "lng": 114.1714,
+      "aliases": [
+        "波鞋街",
+        "花園街",
+        "fa yuen street"
+      ]
+    },
+    {
+      "id": "sino_centre",
+      "nameZh": "信和中心",
+      "nameEn": "Sino Centre",
+      "district": "旺角",
+      "districtEn": "Mong Kok",
+      "tag": "商場",
+      "lat": 22.3161,
+      "lng": 114.1704,
+      "aliases": [
+        "信和",
+        "sino centre"
+      ]
+    },
+    {
+      "id": "argyle_centre",
+      "nameZh": "旺角中心",
+      "nameEn": "Argyle Centre",
+      "district": "旺角",
+      "districtEn": "Mong Kok",
+      "tag": "商場",
+      "lat": 22.3197,
+      "lng": 114.1697,
+      "aliases": [
+        "旺中",
+        "argyle centre"
+      ]
+    },
+    {
+      "id": "top_mk",
+      "nameZh": "T.O.P This is Our Place",
+      "nameEn": "T.O.P Mong Kok",
+      "district": "旺角",
+      "districtEn": "Mong Kok",
+      "tag": "商場",
+      "lat": 22.3204,
+      "lng": 114.1695,
+      "aliases": [
+        "top旺角"
+      ]
+    },
+    {
+      "id": "sincere_podium",
+      "nameZh": "先達廣場",
+      "nameEn": "Sin Tat Plaza",
+      "district": "旺角",
+      "districtEn": "Mong Kok",
+      "tag": "商場",
+      "lat": 22.3194,
+      "lng": 114.1706,
+      "aliases": [
+        "先達",
+        "sin tat"
+      ]
+    },
+    {
+      "id": "macpherson",
+      "nameZh": "麥花臣場館",
+      "nameEn": "MacPherson Stadium",
+      "district": "旺角",
+      "districtEn": "Mong Kok",
+      "tag": "文娛",
+      "lat": 22.3186,
+      "lng": 114.173,
+      "aliases": [
+        "麥花臣"
+      ]
+    },
+    {
+      "id": "flower_market",
+      "nameZh": "旺角花墟",
+      "nameEn": "Mong Kok Flower Market",
+      "district": "太子",
+      "districtEn": "Prince Edward",
+      "tag": "景點",
+      "lat": 22.325,
+      "lng": 114.1723,
+      "aliases": [
+        "花墟",
+        "flower market"
+      ]
+    },
+    {
+      "id": "goldfish_market",
+      "nameZh": "金魚街 (通菜街北)",
+      "nameEn": "Goldfish Market",
+      "district": "太子 / 旺角",
+      "districtEn": "Prince Edward / Mong Kok",
+      "tag": "景點",
+      "lat": 22.3227,
+      "lng": 114.1695,
+      "aliases": [
+        "金魚街",
+        "goldfish market"
+      ]
+    },
+    {
+      "id": "bird_garden",
+      "nameZh": "園圃街雀鳥花園",
+      "nameEn": "Yuen Po Street Bird Garden",
+      "district": "太子",
+      "districtEn": "Prince Edward",
+      "tag": "景點",
+      "lat": 22.3259,
+      "lng": 114.1744,
+      "aliases": [
+        "雀鳥花園",
+        "雀仔街",
+        "bird garden"
+      ]
+    },
+    {
+      "id": "olympian_city",
+      "nameZh": "奧海城 (二期)",
+      "nameEn": "Olympian City 2",
+      "district": "大角咀 / 奧運",
+      "districtEn": "Tai Kok Tsui / Olympic",
+      "tag": "商場",
+      "lat": 22.317,
+      "lng": 114.1613,
+      "aliases": [
+        "奧海城",
+        "大角咀",
+        "olympian city"
+      ]
+    },
+    {
+      "id": "v_walk",
+      "nameZh": "V Walk 商場",
+      "nameEn": "V Walk",
+      "district": "南昌",
+      "districtEn": "Nam Cheong",
+      "tag": "商場",
+      "lat": 22.3274,
+      "lng": 114.1536,
+      "aliases": [
+        "vwalk",
+        "匯璽"
+      ]
+    },
+    {
+      "id": "golden_computer",
+      "nameZh": "黃金電腦商場 (高登電腦中心)",
+      "nameEn": "Golden Computer Arcade",
+      "district": "深水埗",
+      "districtEn": "Sham Shui Po",
+      "tag": "商場",
+      "lat": 22.3318,
+      "lng": 114.1621,
+      "aliases": [
+        "黃金",
+        "高登",
+        "ssp"
+      ]
+    },
+    {
+      "id": "apliu_street",
+      "nameZh": "鴨寮街",
+      "nameEn": "Apliu Street",
+      "district": "深水埗",
+      "districtEn": "Sham Shui Po",
+      "tag": "景點",
+      "lat": 22.3298,
+      "lng": 114.1612,
+      "aliases": [
+        "鴨寮街跳蚤市場"
+      ]
+    },
+    {
+      "id": "dragon_centre",
+      "nameZh": "西九龍中心",
+      "nameEn": "Dragon Centre",
+      "district": "深水埗",
+      "districtEn": "Sham Shui Po",
+      "tag": "商場",
+      "lat": 22.3311,
+      "lng": 114.1599,
+      "aliases": [
+        "dragon centre"
+      ]
+    },
+    {
+      "id": "d2_place",
+      "nameZh": "D2 Place",
+      "nameEn": "D2 Place (Lai Chi Kok)",
+      "district": "荔枝角",
+      "districtEn": "Lai Chi Kok",
+      "tag": "商場",
+      "lat": 22.3366,
+      "lng": 114.1481,
+      "aliases": [
+        "d2",
+        "d2 place"
+      ]
+    },
+    {
+      "id": "meifoo_sun_chuen",
+      "nameZh": "美孚新邨",
+      "nameEn": "Mei Foo Sun Chuen",
+      "district": "美孚",
+      "districtEn": "Mei Foo",
+      "tag": "屋苑",
+      "lat": 22.3368,
+      "lng": 114.1394,
+      "aliases": [
+        "美孚",
+        "meifoo"
+      ]
+    },
+    {
+      "id": "west_kowloon_courts",
+      "nameZh": "西九龍法院大樓",
+      "nameEn": "West Kowloon Law Courts Building",
+      "district": "長沙灣",
+      "districtEn": "Cheung Sha Wan",
+      "tag": "商業",
+      "lat": 22.3324,
+      "lng": 114.1516,
+      "aliases": [
+        "西九龍裁判法院",
+        "西九法院"
+      ]
+    },
+    {
+      "id": "festival_walk",
+      "nameZh": "又一城",
+      "nameEn": "Festival Walk",
+      "district": "九龍塘",
+      "districtEn": "Kowloon Tong",
+      "tag": "商場",
+      "lat": 22.3372,
+      "lng": 114.1745,
+      "aliases": [
+        "九龍塘又一城",
+        "festival walk"
+      ]
+    },
+    {
+      "id": "lok_fu_place",
+      "nameZh": "樂富廣場",
+      "nameEn": "Lok Fu Place",
+      "district": "樂富",
+      "districtEn": "Lok Fu",
+      "tag": "商場",
+      "lat": 22.338,
+      "lng": 114.1872,
+      "aliases": [
+        "樂富",
+        "lok fu"
+      ]
+    },
+    {
+      "id": "kowloon_walled_city",
+      "nameZh": "九龍寨城公園",
+      "nameEn": "Kowloon Walled City Park",
+      "district": "九龍城",
+      "districtEn": "Kowloon City",
+      "tag": "景點",
+      "lat": 22.3321,
+      "lng": 114.1903,
+      "aliases": [
+        "寨城公園",
+        "九龍城"
+      ]
+    },
+    {
+      "id": "kowloon_city_plaza",
+      "nameZh": "九龍城廣場",
+      "nameEn": "Kowloon City Plaza",
+      "district": "九龍城",
+      "districtEn": "Kowloon City",
+      "tag": "商場",
+      "lat": 22.3311,
+      "lng": 114.1885,
+      "aliases": [
+        "kcp"
+      ]
+    },
+    {
+      "id": "wong_tai_sin_temple",
+      "nameZh": "黃大仙祠 (嗇色園)",
+      "nameEn": "Wong Tai Sin Temple",
+      "district": "黃大仙",
+      "districtEn": "Wong Tai Sin",
+      "tag": "景點",
+      "lat": 22.3426,
+      "lng": 114.1936,
+      "aliases": [
+        "嗇色園",
+        "wts"
+      ]
+    },
+    {
+      "id": "temple_mall",
+      "nameZh": "黃大仙中心 (北館)",
+      "nameEn": "Temple Mall",
+      "district": "黃大仙",
+      "districtEn": "Wong Tai Sin",
+      "tag": "商場",
+      "lat": 22.3418,
+      "lng": 114.1939,
+      "aliases": [
+        "黃大仙中心"
+      ]
+    },
+    {
+      "id": "mikiki",
+      "nameZh": "Mikiki 商場",
+      "nameEn": "Mikiki Mall (San Po Kong)",
+      "district": "新蒲崗",
+      "districtEn": "San Po Kong",
+      "tag": "商場",
+      "lat": 22.3338,
+      "lng": 114.1966,
+      "aliases": [
+        "mikiki",
+        "新蒲崗",
+        "譽港灣"
+      ]
+    },
+    {
+      "id": "plaza_hollywood",
+      "nameZh": "荷里活廣場",
+      "nameEn": "Plaza Hollywood",
+      "district": "鑽石山",
+      "districtEn": "Diamond Hill",
+      "tag": "商場",
+      "lat": 22.3407,
+      "lng": 114.2022,
+      "aliases": [
+        "hollywood plaza"
+      ]
+    },
+    {
+      "id": "nan_lian_garden",
+      "nameZh": "南蓮園池 (志蓮淨苑)",
+      "nameEn": "Nan Lian Garden & Chi Lin Nunnery",
+      "district": "鑽石山",
+      "districtEn": "Diamond Hill",
+      "tag": "景點",
+      "lat": 22.3389,
+      "lng": 114.2054,
+      "aliases": [
+        "南蓮園池",
+        "志蓮淨苑",
+        "chi lin"
+      ]
+    },
+    {
+      "id": "kai_tak_sports",
+      "nameZh": "啟德體育園 (主場館)",
+      "nameEn": "Kai Tak Sports Park",
+      "district": "啟德",
+      "districtEn": "Kai Tak",
+      "tag": "文娛",
+      "lat": 22.3237,
+      "lng": 114.1972,
+      "aliases": [
+        "啟德主場館",
+        "體育園",
+        "啟德零售館",
+        "kai tak stadium"
+      ]
+    },
+    {
+      "id": "airside",
+      "nameZh": "AIRSIDE 商場",
+      "nameEn": "AIRSIDE (Kai Tak)",
+      "district": "啟德",
+      "districtEn": "Kai Tak",
+      "tag": "商場",
+      "lat": 22.3315,
+      "lng": 114.1984,
+      "aliases": [
+        "airside"
+      ]
+    },
+    {
+      "id": "the_twins_kaitak",
+      "nameZh": "雙子匯 (SOGO 啟德)",
+      "nameEn": "The Twins (SOGO Kai Tak)",
+      "district": "啟德",
+      "districtEn": "Kai Tak",
+      "tag": "商場",
+      "lat": 22.3324,
+      "lng": 114.1997,
+      "aliases": [
+        "雙子匯",
+        "sogo啟德",
+        "the twins"
+      ]
+    },
+    {
+      "id": "telford_plaza",
+      "nameZh": "德福廣場",
+      "nameEn": "Telford Plaza",
+      "district": "九龍灣",
+      "districtEn": "Kowloon Bay",
+      "tag": "商場",
+      "lat": 22.3228,
+      "lng": 114.2139,
+      "aliases": [
+        "德福",
+        "九龍灣德福",
+        "telford"
+      ]
+    },
+    {
+      "id": "amoy_plaza",
+      "nameZh": "淘大商場 (淘大花園)",
+      "nameEn": "Amoy Plaza",
+      "district": "九龍灣",
+      "districtEn": "Kowloon Bay",
+      "tag": "商場",
+      "lat": 22.3245,
+      "lng": 114.2163,
+      "aliases": [
+        "淘大",
+        "amoy"
+      ]
+    },
+    {
+      "id": "megabox",
+      "nameZh": "MegaBox 九龍灣",
+      "nameEn": "MegaBox Kowloon Bay",
+      "district": "九龍灣",
+      "districtEn": "Kowloon Bay",
+      "tag": "商場",
+      "lat": 22.3199,
+      "lng": 114.2087,
+      "aliases": [
+        "megabox",
+        "宜家九龍灣",
+        "ikea kowloon bay"
+      ]
+    },
+    {
+      "id": "apm_kt",
+      "nameZh": "APM 創紀之城",
+      "nameEn": "APM Millennium City",
+      "district": "觀塘",
+      "districtEn": "Kwun Tong",
+      "tag": "商場",
+      "lat": 22.3125,
+      "lng": 114.2252,
+      "aliases": [
+        "apm",
+        "觀塘apm",
+        "kt"
+      ]
+    },
+    {
+      "id": "ym2_kt",
+      "nameZh": "裕民坊 YM2",
+      "nameEn": "YM2 Yue Man Square",
+      "district": "觀塘",
+      "districtEn": "Kwun Tong",
+      "tag": "商場",
+      "lat": 22.3143,
+      "lng": 114.2255,
+      "aliases": [
+        "裕民坊",
+        "ym2",
+        "yue man square"
+      ]
+    },
+    {
+      "id": "kt_promenade",
+      "nameZh": "觀塘海濱花園",
+      "nameEn": "Kwun Tong Promenade",
+      "district": "觀塘",
+      "districtEn": "Kwun Tong",
+      "tag": "景點",
+      "lat": 22.3124,
+      "lng": 114.2179,
+      "aliases": [
+        "觀塘海濱"
+      ]
+    },
+    {
+      "id": "laguna_city",
+      "nameZh": "麗港城商場 (麗港城)",
+      "nameEn": "Laguna Plaza (Laguna City)",
+      "district": "茶果嶺 / 藍田",
+      "districtEn": "Lam Tin",
+      "tag": "屋苑",
+      "lat": 22.3065,
+      "lng": 114.2281,
+      "aliases": [
+        "麗港城",
+        "laguna"
+      ]
+    },
+    {
+      "id": "domain_yt",
+      "nameZh": "大本型 (Domain)",
+      "nameEn": "Domain Mall (Yau Tong)",
+      "district": "油塘",
+      "districtEn": "Yau Tong",
+      "tag": "商場",
+      "lat": 22.2966,
+      "lng": 114.2381,
+      "aliases": [
+        "大本型",
+        "domain"
+      ]
+    },
+    {
+      "id": "new_town_plaza",
+      "nameZh": "新城市廣場",
+      "nameEn": "New Town Plaza",
+      "district": "沙田",
+      "districtEn": "Sha Tin",
+      "tag": "商場",
+      "lat": 22.3814,
+      "lng": 114.1886,
+      "aliases": [
+        "沙田新城市",
+        "ntp",
+        "shatin"
+      ]
+    },
+    {
+      "id": "citylink_plaza",
+      "nameZh": "連城廣場",
+      "nameEn": "Citylink Plaza",
+      "district": "沙田",
+      "districtEn": "Sha Tin",
+      "tag": "商場",
+      "lat": 22.3823,
+      "lng": 114.1877,
+      "aliases": [
+        "連城廣場"
+      ]
+    },
+    {
+      "id": "homesquare_st",
+      "nameZh": "HomeSquare (IKEA 沙田)",
+      "nameEn": "HomeSquare (Grand Central Plaza)",
+      "district": "沙田",
+      "districtEn": "Sha Tin",
+      "tag": "商場",
+      "lat": 22.3852,
+      "lng": 114.1872,
+      "aliases": [
+        "homesquare",
+        "新城市中央廣場",
+        "ikea沙田"
+      ]
+    },
+    {
+      "id": "heritage_museum",
+      "nameZh": "香港文化博物館",
+      "nameEn": "Hong Kong Heritage Museum",
+      "district": "沙田",
+      "districtEn": "Sha Tin",
+      "tag": "文娛",
+      "lat": 22.3771,
+      "lng": 114.1856,
+      "aliases": [
+        "文化博物館",
+        "heritage museum"
+      ]
+    },
+    {
+      "id": "che_kung_temple",
+      "nameZh": "沙田車公廟",
+      "nameEn": "Che Kung Temple",
+      "district": "大圍",
+      "districtEn": "Tai Wai",
+      "tag": "景點",
+      "lat": 22.3733,
+      "lng": 114.1823,
+      "aliases": [
+        "車公廟"
+      ]
+    },
+    {
+      "id": "the_wai",
+      "nameZh": "圍方 (The Wai)",
+      "nameEn": "The Wai (Tai Wai)",
+      "district": "大圍",
+      "districtEn": "Tai Wai",
+      "tag": "商場",
+      "lat": 22.3728,
+      "lng": 114.1786,
+      "aliases": [
+        "圍方",
+        "thewai",
+        "tai wai mall"
+      ]
+    },
+    {
+      "id": "city_one_st",
+      "nameZh": "沙田第一城 (置富第一城)",
+      "nameEn": "City One Shatin",
+      "district": "沙田",
+      "districtEn": "Sha Tin",
+      "tag": "屋苑",
+      "lat": 22.3863,
+      "lng": 114.2041,
+      "aliases": [
+        "第一城",
+        "city one"
+      ]
+    },
+    {
+      "id": "shatin_racecourse",
+      "nameZh": "沙田馬場",
+      "nameEn": "Sha Tin Racecourse",
+      "district": "沙田",
+      "districtEn": "Sha Tin",
+      "tag": "景點",
+      "lat": 22.3999,
+      "lng": 114.2055,
+      "aliases": [
+        "彭福公園",
+        "racecourse"
+      ]
+    },
+    {
+      "id": "mostown",
+      "nameZh": "MOSTown 新港城中心",
+      "nameEn": "MOSTown (Sunshine City)",
+      "district": "馬鞍山",
+      "districtEn": "Ma On Shan",
+      "tag": "商場",
+      "lat": 22.4243,
+      "lng": 114.2314,
+      "aliases": [
+        "新港城",
+        "馬鞍山",
+        "mostown",
+        "mos"
+      ]
+    },
+    {
+      "id": "mos_plaza",
+      "nameZh": "馬鞍山廣場",
+      "nameEn": "Ma On Shan Plaza",
+      "district": "馬鞍山",
+      "districtEn": "Ma On Shan",
+      "tag": "商場",
+      "lat": 22.4256,
+      "lng": 114.2316,
+      "aliases": [
+        "馬鞍山廣場"
+      ]
+    },
+    {
+      "id": "science_park",
+      "nameZh": "香港科學園",
+      "nameEn": "Hong Kong Science Park (HKSTP)",
+      "district": "白石角",
+      "districtEn": "Pak Shek Kok",
+      "tag": "商業",
+      "lat": 22.4265,
+      "lng": 114.2097,
+      "aliases": [
+        "科學園",
+        "hkstp",
+        "白石角",
+        "science park"
+      ]
+    },
+    {
+      "id": "tai_po_mega",
+      "nameZh": "大埔超級城",
+      "nameEn": "Tai Po Mega Mall",
+      "district": "大埔",
+      "districtEn": "Tai Po",
+      "tag": "商場",
+      "lat": 22.4517,
+      "lng": 114.1695,
+      "aliases": [
+        "超級城",
+        "大埔中心",
+        "taipo"
+      ]
+    },
+    {
+      "id": "uptown_plaza_tp",
+      "nameZh": "新達廣場",
+      "nameEn": "Uptown Plaza (Tai Po Market)",
+      "district": "大埔",
+      "districtEn": "Tai Po",
+      "tag": "商場",
+      "lat": 22.4446,
+      "lng": 114.1704,
+      "aliases": [
+        "新達廣場"
+      ]
+    },
+    {
+      "id": "tai_po_waterfront",
+      "nameZh": "大埔海濱公園",
+      "nameEn": "Tai Po Waterfront Park",
+      "district": "大埔",
+      "districtEn": "Tai Po",
+      "tag": "景點",
+      "lat": 22.4508,
+      "lng": 114.1818,
+      "aliases": [
+        "大埔海濱",
+        "回歸紀念塔"
+      ]
+    },
+    {
+      "id": "kadoorie_farm",
+      "nameZh": "嘉道理農場暨植物園",
+      "nameEn": "Kadoorie Farm and Botanic Garden",
+      "district": "大埔",
+      "districtEn": "Tai Po",
+      "tag": "景點",
+      "lat": 22.4328,
+      "lng": 114.1173,
+      "aliases": [
+        "嘉道理農場",
+        "kfbg"
+      ]
+    },
+    {
+      "id": "landmark_north",
+      "nameZh": "上水廣場",
+      "nameEn": "Landmark North",
+      "district": "上水",
+      "districtEn": "Sheung Shui",
+      "tag": "商場",
+      "lat": 22.5026,
+      "lng": 114.1279,
+      "aliases": [
+        "上水廣場",
+        "sheung shui"
+      ]
+    },
+    {
+      "id": "metropolis_plaza_ss",
+      "nameZh": "新都廣場",
+      "nameEn": "Metropolis Plaza",
+      "district": "上水",
+      "districtEn": "Sheung Shui",
+      "tag": "商場",
+      "lat": 22.5023,
+      "lng": 114.1288,
+      "aliases": [
+        "新都廣場",
+        "metropolis plaza"
+      ]
+    },
+    {
+      "id": "sheung_shui_centre",
+      "nameZh": "上水中心購物商場",
+      "nameEn": "Sheung Shui Centre Shopping Arcade",
+      "district": "上水",
+      "districtEn": "Sheung Shui",
+      "tag": "商場",
+      "lat": 22.5015,
+      "lng": 114.1303,
+      "aliases": [
+        "上水中心",
+        "sheung shui centre"
+      ]
+    },
+    {
+      "id": "fanling_town_centre",
+      "nameZh": "粉嶺名都",
+      "nameEn": "Fanling Town Centre",
+      "district": "粉嶺",
+      "districtEn": "Fanling",
+      "tag": "商場",
+      "lat": 22.4917,
+      "lng": 114.1394,
+      "aliases": [
+        "粉嶺名都",
+        "fanling town centre"
+      ]
+    },
+    {
+      "id": "fanling_centre",
+      "nameZh": "粉嶺中心購物商場",
+      "nameEn": "Fanling Centre",
+      "district": "粉嶺",
+      "districtEn": "Fanling",
+      "tag": "商場",
+      "lat": 22.4914,
+      "lng": 114.1412,
+      "aliases": [
+        "粉嶺中心",
+        "fanling centre"
+      ]
+    },
+    {
+      "id": "luen_wo_hui",
+      "nameZh": "聯和墟 (帝庭軒商場)",
+      "nameEn": "Luen Wo Hui",
+      "district": "粉嶺",
+      "districtEn": "Fanling",
+      "tag": "商場",
+      "lat": 22.4998,
+      "lng": 114.1424,
+      "aliases": [
+        "聯和墟",
+        "帝庭軒"
+      ]
+    },
+    {
+      "id": "popcorn_tko",
+      "nameZh": "PopCorn 商場",
+      "nameEn": "PopCorn (Tseung Kwan O)",
+      "district": "將軍澳",
+      "districtEn": "Tseung Kwan O",
+      "tag": "商場",
+      "lat": 22.3076,
+      "lng": 114.2597,
+      "aliases": [
+        "popcorn",
+        "tko"
+      ]
+    },
+    {
+      "id": "park_central_tko",
+      "nameZh": "將軍澳中心 (Park Central)",
+      "nameEn": "Park Central",
+      "district": "將軍澳",
+      "districtEn": "Tseung Kwan O",
+      "tag": "商場",
+      "lat": 22.3065,
+      "lng": 114.2571,
+      "aliases": [
+        "將中",
+        "將軍澳中心"
+      ]
+    },
+    {
+      "id": "tko_plaza",
+      "nameZh": "將軍澳廣場",
+      "nameEn": "Tseung Kwan O Plaza",
+      "district": "將軍澳",
+      "districtEn": "Tseung Kwan O",
+      "tag": "商場",
+      "lat": 22.3087,
+      "lng": 114.2618,
+      "aliases": [
+        "將廣",
+        "將軍澳廣場"
+      ]
+    },
+    {
+      "id": "immigration_hq_tko",
+      "nameZh": "入境事務處總部 (將軍澳)",
+      "nameEn": "Immigration Headquarters (Tseung Kwan O)",
+      "district": "將軍澳",
+      "districtEn": "Tseung Kwan O",
+      "tag": "商業",
+      "lat": 22.3046,
+      "lng": 114.2591,
+      "aliases": [
+        "入境處總部",
+        "將軍澳入境處",
+        "immigration hq"
+      ]
+    },
+    {
+      "id": "east_point_city",
+      "nameZh": "東港城",
+      "nameEn": "East Point City (Hang Hau)",
+      "district": "坑口",
+      "districtEn": "Hang Hau",
+      "tag": "商場",
+      "lat": 22.3161,
+      "lng": 114.2654,
+      "aliases": [
+        "坑口東港城",
+        "連理街"
+      ]
+    },
+    {
+      "id": "mcp_polam",
+      "nameZh": "新都城中心 (MCP)",
+      "nameEn": "MCP Central (Metro City Plaza)",
+      "district": "寶琳",
+      "districtEn": "Po Lam",
+      "tag": "商場",
+      "lat": 22.3228,
+      "lng": 114.258,
+      "aliases": [
+        "新都城",
+        "mcp",
+        "metro city"
+      ]
+    },
+    {
+      "id": "lohas_mall",
+      "nameZh": "The LOHAS 康城商場",
+      "nameEn": "The LOHAS (LOHAS Park)",
+      "district": "日出康城",
+      "districtEn": "LOHAS Park",
+      "tag": "商場",
+      "lat": 22.2959,
+      "lng": 114.2695,
+      "aliases": [
+        "康城",
+        "日出康城",
+        "lohas"
+      ]
+    },
+    {
+      "id": "metroplaza",
+      "nameZh": "新都會廣場",
+      "nameEn": "Metroplaza (Kwai Fong)",
+      "district": "葵芳",
+      "districtEn": "Kwai Fong",
+      "tag": "商場",
+      "lat": 22.3574,
+      "lng": 114.1267,
+      "aliases": [
+        "新都會",
+        "kwai fong"
+      ]
+    },
+    {
+      "id": "kwai_chung_plaza",
+      "nameZh": "葵涌廣場",
+      "nameEn": "Kwai Chung Plaza",
+      "district": "葵芳",
+      "districtEn": "Kwai Fong",
+      "tag": "商場",
+      "lat": 22.3583,
+      "lng": 114.1277,
+      "aliases": [
+        "葵廣",
+        "葵涌廣場"
+      ]
+    },
+    {
+      "id": "maritime_square",
+      "nameZh": "青衣城",
+      "nameEn": "Maritime Square (Tsing Yi)",
+      "district": "青衣",
+      "districtEn": "Tsing Yi",
+      "tag": "商場",
+      "lat": 22.3586,
+      "lng": 114.1074,
+      "aliases": [
+        "青衣城一期",
+        "青衣城二期",
+        "tsing yi"
+      ]
+    },
+    {
+      "id": "tsuen_wan_plaza",
+      "nameZh": "荃灣廣場",
+      "nameEn": "Tsuen Wan Plaza",
+      "district": "荃灣",
+      "districtEn": "Tsuen Wan",
+      "tag": "商場",
+      "lat": 22.3708,
+      "lng": 114.1114,
+      "aliases": [
+        "tsuen wan plaza"
+      ]
+    },
+    {
+      "id": "nina_mall",
+      "nameZh": "如心廣場",
+      "nameEn": "Nina Mall",
+      "district": "荃灣",
+      "districtEn": "Tsuen Wan",
+      "tag": "商場",
+      "lat": 22.3688,
+      "lng": 114.1133,
+      "aliases": [
+        "如心",
+        "nina tower"
+      ]
+    },
+    {
+      "id": "op_mall",
+      "nameZh": "海之戀商場 (OP Mall)",
+      "nameEn": "OP Mall (Ocean Pride)",
+      "district": "荃灣西",
+      "districtEn": "Tsuen Wan West",
+      "tag": "商場",
+      "lat": 22.3684,
+      "lng": 114.1095,
+      "aliases": [
+        "海之戀",
+        "op mall"
+      ]
+    },
+    {
+      "id": "citywalk",
+      "nameZh": "荃新天地 (Citywalk)",
+      "nameEn": "Citywalk (Tsuen Wan)",
+      "district": "荃灣",
+      "districtEn": "Tsuen Wan",
+      "tag": "商場",
+      "lat": 22.3704,
+      "lng": 114.1137,
+      "aliases": [
+        "荃新天地",
+        "citywalk"
+      ]
+    },
+    {
+      "id": "dpark",
+      "nameZh": "愉景新城 (D·PARK)",
+      "nameEn": "D-PARK (Discovery Park)",
+      "district": "荃灣",
+      "districtEn": "Tsuen Wan",
+      "tag": "商場",
+      "lat": 22.3765,
+      "lng": 114.1116,
+      "aliases": [
+        "愉景新城",
+        "dpark",
+        "d park"
+      ]
+    },
+    {
+      "id": "luk_yeung",
+      "nameZh": "綠楊坊",
+      "nameEn": "Luk Yeung Galleria",
+      "district": "荃灣",
+      "districtEn": "Tsuen Wan",
+      "tag": "商場",
+      "lat": 22.3736,
+      "lng": 114.119,
+      "aliases": [
+        "綠楊新邨",
+        "luk yeung"
+      ]
+    },
+    {
+      "id": "kolour_tw",
+      "nameZh": "荃灣千色匯",
+      "nameEn": "KOLOUR Tsuen Wan",
+      "district": "荃灣",
+      "districtEn": "Tsuen Wan",
+      "tag": "商場",
+      "lat": 22.3716,
+      "lng": 114.1185,
+      "aliases": [
+        "千色匯荃灣"
+      ]
+    },
+    {
+      "id": "the_mills",
+      "nameZh": "南豐紗廠 (The Mills)",
+      "nameEn": "The Mills (Nan Fung Cotton Mills)",
+      "district": "荃灣",
+      "districtEn": "Tsuen Wan",
+      "tag": "景點",
+      "lat": 22.3752,
+      "lng": 114.1103,
+      "aliases": [
+        "南豐紗廠",
+        "the mills"
+      ]
+    },
+    {
+      "id": "park_island",
+      "nameZh": "珀麗灣 (馬灣)",
+      "nameEn": "Park Island (Ma Wan)",
+      "district": "馬灣",
+      "districtEn": "Ma Wan",
+      "tag": "屋苑",
+      "lat": 22.3504,
+      "lng": 114.0609,
+      "aliases": [
+        "馬灣",
+        "珀麗灣"
+      ]
+    },
+    {
+      "id": "tm_town_plaza",
+      "nameZh": "屯門市廣場",
+      "nameEn": "Tuen Mun Town Plaza",
+      "district": "屯門",
+      "districtEn": "Tuen Mun",
+      "tag": "商場",
+      "lat": 22.3932,
+      "lng": 113.9767,
+      "aliases": [
+        "屯市",
+        "市廣場",
+        "tmtp",
+        "tuen mun"
+      ]
+    },
+    {
+      "id": "trend_plaza_tm",
+      "nameZh": "屯門時代廣場",
+      "nameEn": "Trend Plaza (Tuen Mun)",
+      "district": "屯門",
+      "districtEn": "Tuen Mun",
+      "tag": "商場",
+      "lat": 22.391,
+      "lng": 113.9761,
+      "aliases": [
+        "屯門時代廣場",
+        "trend plaza"
+      ]
+    },
+    {
+      "id": "v_city",
+      "nameZh": "V city 商場",
+      "nameEn": "V city (Tuen Mun)",
+      "district": "屯門",
+      "districtEn": "Tuen Mun",
+      "tag": "商場",
+      "lat": 22.3953,
+      "lng": 113.9736,
+      "aliases": [
+        "vcity",
+        "屯門vcity"
+      ]
+    },
+    {
+      "id": "tuen_mun_park",
+      "nameZh": "屯門公園",
+      "nameEn": "Tuen Mun Park",
+      "district": "屯門",
+      "districtEn": "Tuen Mun",
+      "tag": "景點",
+      "lat": 22.3924,
+      "lng": 113.9736,
+      "aliases": [
+        "屯門公園"
+      ]
+    },
+    {
+      "id": "gold_coast",
+      "nameZh": "香港黃金海岸",
+      "nameEn": "Hong Kong Gold Coast",
+      "district": "屯門",
+      "districtEn": "Tuen Mun",
+      "tag": "景點",
+      "lat": 22.3727,
+      "lng": 113.9927,
+      "aliases": [
+        "黃金海岸",
+        "黃金泳灘",
+        "gold coast"
+      ]
+    },
+    {
+      "id": "yoho_mall",
+      "nameZh": "形點 YOHO MALL",
+      "nameEn": "YOHO MALL (Yuen Long)",
+      "district": "元朗",
+      "districtEn": "Yuen Long",
+      "tag": "商場",
+      "lat": 22.4455,
+      "lng": 114.0355,
+      "aliases": [
+        "yoho",
+        "形點",
+        "元朗yoho",
+        "yuen long"
+      ]
+    },
+    {
+      "id": "yuen_long_plaza",
+      "nameZh": "元朗廣場",
+      "nameEn": "Yuen Long Plaza",
+      "district": "元朗",
+      "districtEn": "Yuen Long",
+      "tag": "商場",
+      "lat": 22.4451,
+      "lng": 114.0243,
+      "aliases": [
+        "元朗廣場"
+      ]
+    },
+    {
+      "id": "kolour_yl",
+      "nameZh": "元朗千色匯",
+      "nameEn": "KOLOUR Yuen Long",
+      "district": "元朗",
+      "districtEn": "Yuen Long",
+      "tag": "商場",
+      "lat": 22.4445,
+      "lng": 114.0273,
+      "aliases": [
+        "千色匯元朗",
+        "kolour yuen long"
+      ]
+    },
+    {
+      "id": "kingswood_woo",
+      "nameZh": "+WOO 嘉湖 (嘉湖山莊)",
+      "nameEn": "+WOO Kingswood",
+      "district": "天水圍",
+      "districtEn": "Tin Shui Wai",
+      "tag": "商場",
+      "lat": 22.4576,
+      "lng": 114.0033,
+      "aliases": [
+        "嘉湖",
+        "嘉湖山莊",
+        "woo",
+        "tin shui wai",
+        "tsw"
+      ]
+    },
+    {
+      "id": "wetland_park",
+      "nameZh": "香港濕地公園",
+      "nameEn": "Hong Kong Wetland Park",
+      "district": "天水圍",
+      "districtEn": "Tin Shui Wai",
+      "tag": "景點",
+      "lat": 22.4694,
+      "lng": 114.0054,
+      "aliases": [
+        "濕地公園",
+        "wetland park"
+      ]
+    },
+    {
+      "id": "citygate",
+      "nameZh": "東薈城名店倉",
+      "nameEn": "Citygate Outlets",
+      "district": "東涌",
+      "districtEn": "Tung Chung",
+      "tag": "商場",
+      "lat": 22.2896,
+      "lng": 113.9408,
+      "aliases": [
+        "東薈城",
+        "citygate",
+        "tung chung",
+        "outlets"
+      ]
+    },
+    {
+      "id": "ngong_ping_360_tc",
+      "nameZh": "昂坪 360 東涌纜車站",
+      "nameEn": "Ngong Ping 360 Tung Chung Cable Car Terminal",
+      "district": "東涌",
+      "districtEn": "Tung Chung",
+      "tag": "景點",
+      "lat": 22.2899,
+      "lng": 113.9383,
+      "aliases": [
+        "昂坪360",
+        "東涌纜車站"
+      ]
+    },
+    {
+      "id": "disneyland",
+      "nameZh": "香港迪士尼樂園",
+      "nameEn": "Hong Kong Disneyland Resort",
+      "district": "大嶼山",
+      "districtEn": "Lantau",
+      "tag": "景點",
+      "lat": 22.313,
+      "lng": 114.0413,
+      "aliases": [
+        "迪士尼",
+        "disneyland",
+        "disney"
+      ]
+    },
+    {
+      "id": "asiaworld_expo",
+      "nameZh": "亞洲國際博覽館 (亞博)",
+      "nameEn": "AsiaWorld-Expo (AWE)",
+      "district": "赤鱲角",
+      "districtEn": "Chek Lap Kok",
+      "tag": "文娛",
+      "lat": 22.3217,
+      "lng": 113.9415,
+      "aliases": [
+        "亞博",
+        "博覽館",
+        "awe",
+        "asiaworld"
+      ]
+    },
+    {
+      "id": "big_buddha",
+      "nameZh": "天壇大佛 (寶蓮禪寺)",
+      "nameEn": "Tian Tan Buddha (Po Lin Monastery)",
+      "district": "大嶼山",
+      "districtEn": "Lantau",
+      "tag": "景點",
+      "lat": 22.254,
+      "lng": 113.905,
+      "aliases": [
+        "天壇大佛",
+        "寶蓮寺",
+        "big buddha",
+        "po lin"
+      ]
+    },
+    {
+      "id": "ngong_ping_village",
+      "nameZh": "昂坪市集 (昂坪纜車站)",
+      "nameEn": "Ngong Ping Village & Cable Car Terminal",
+      "district": "大嶼山",
+      "districtEn": "Lantau",
+      "tag": "景點",
+      "lat": 22.2564,
+      "lng": 113.9016,
+      "aliases": [
+        "昂坪市集",
+        "昂坪",
+        "ngong ping village"
+      ]
+    },
+    {
+      "id": "tai_o",
+      "nameZh": "大澳漁村 (大澳巴士總站)",
+      "nameEn": "Tai O Fishing Village",
+      "district": "大嶼山",
+      "districtEn": "Lantau",
+      "tag": "景點",
+      "lat": 22.2537,
+      "lng": 113.8623,
+      "aliases": [
+        "大澳",
+        "tai o"
+      ]
+    },
+    {
+      "id": "discovery_bay",
+      "nameZh": "愉景灣廣場",
+      "nameEn": "Discovery Bay Plaza",
+      "district": "大嶼山",
+      "districtEn": "Lantau",
+      "tag": "屋苑",
+      "lat": 22.2957,
+      "lng": 114.017,
+      "aliases": [
+        "愉景灣",
+        "db",
+        "discovery bay"
+      ]
+    },
+    {
+      "id": "mui_wo",
+      "nameZh": "梅窩碼頭",
+      "nameEn": "Mui Wo Ferry Pier",
+      "district": "大嶼山",
+      "districtEn": "Lantau",
+      "tag": "景點",
+      "lat": 22.2647,
+      "lng": 114.0014,
+      "aliases": [
+        "梅窩",
+        "銀礦灣",
+        "mui wo"
+      ]
+    },
+    {
+      "id": "qmh",
+      "nameZh": "瑪麗醫院",
+      "nameEn": "Queen Mary Hospital (QMH)",
+      "district": "薄扶林",
+      "districtEn": "Pok Fu Lam",
+      "tag": "醫院",
+      "lat": 22.2704,
+      "lng": 114.131,
+      "aliases": [
+        "qmh",
+        "瑪麗"
+      ]
+    },
+    {
+      "id": "pyneh",
+      "nameZh": "東區尤德夫人那打素醫院 (東區醫院)",
+      "nameEn": "Pamela Youde Nethersole Eastern Hospital (PYNEH)",
+      "district": "柴灣",
+      "districtEn": "Chai Wan",
+      "tag": "醫院",
+      "lat": 22.2695,
+      "lng": 114.2361,
+      "aliases": [
+        "東區醫院",
+        "pyneh",
+        "eastern hospital"
+      ]
+    },
+    {
+      "id": "ruttonjee",
+      "nameZh": "律敦治醫院",
+      "nameEn": "Ruttonjee Hospital",
+      "district": "灣仔",
+      "districtEn": "Wan Chai",
+      "tag": "醫院",
+      "lat": 22.2759,
+      "lng": 114.1753,
+      "aliases": [
+        "律敦治",
+        "ruttonjee"
+      ]
+    },
+    {
+      "id": "tang_shiu_kin",
+      "nameZh": "鄧肇堅醫院",
+      "nameEn": "Tang Shiu Kin Hospital",
+      "district": "灣仔",
+      "districtEn": "Wan Chai",
+      "tag": "醫院",
+      "lat": 22.2753,
+      "lng": 114.1774,
+      "aliases": [
+        "鄧肇堅"
+      ]
+    },
+    {
+      "id": "hksh",
+      "nameZh": "養和醫院",
+      "nameEn": "Hong Kong Sanatorium & Hospital (HKSH)",
+      "district": "跑馬地",
+      "districtEn": "Happy Valley",
+      "tag": "醫院",
+      "lat": 22.2691,
+      "lng": 114.1832,
+      "aliases": [
+        "養和",
+        "hksh",
+        "sanatorium"
+      ]
+    },
+    {
+      "id": "gleneagles",
+      "nameZh": "港怡醫院",
+      "nameEn": "Gleneagles Hospital Hong Kong",
+      "district": "黃竹坑",
+      "districtEn": "Wong Chuk Hang",
+      "tag": "醫院",
+      "lat": 22.252,
+      "lng": 114.1764,
+      "aliases": [
+        "港怡",
+        "gleneagles"
+      ]
+    },
+    {
+      "id": "qeh",
+      "nameZh": "伊利沙伯醫院 (伊院)",
+      "nameEn": "Queen Elizabeth Hospital (QEH)",
+      "district": "油麻地",
+      "districtEn": "Yau Ma Tei",
+      "tag": "醫院",
+      "lat": 22.309,
+      "lng": 114.1752,
+      "aliases": [
+        "伊院",
+        "qeh"
+      ]
+    },
+    {
+      "id": "kwh",
+      "nameZh": "廣華醫院",
+      "nameEn": "Kwong Wah Hospital (KWH)",
+      "district": "油麻地",
+      "districtEn": "Yau Ma Tei",
+      "tag": "醫院",
+      "lat": 22.3149,
+      "lng": 114.1722,
+      "aliases": [
+        "廣華",
+        "kwh"
+      ]
+    },
+    {
+      "id": "baptist_hosp",
+      "nameZh": "香港浸信會醫院 (浸會醫院)",
+      "nameEn": "Hong Kong Baptist Hospital",
+      "district": "九龍塘",
+      "districtEn": "Kowloon Tong",
+      "tag": "醫院",
+      "lat": 22.3401,
+      "lng": 114.1799,
+      "aliases": [
+        "浸會醫院",
+        "baptist hospital"
+      ]
+    },
+    {
+      "id": "cmc",
+      "nameZh": "明愛醫院",
+      "nameEn": "Caritas Medical Centre (CMC)",
+      "district": "深水埗",
+      "districtEn": "Sham Shui Po",
+      "tag": "醫院",
+      "lat": 22.3413,
+      "lng": 114.1528,
+      "aliases": [
+        "明愛",
+        "cmc",
+        "caritas"
+      ]
+    },
+    {
+      "id": "uch",
+      "nameZh": "基督教聯合醫院 (聯合醫院)",
+      "nameEn": "United Christian Hospital (UCH)",
+      "district": "觀塘",
+      "districtEn": "Kwun Tong",
+      "tag": "醫院",
+      "lat": 22.3228,
+      "lng": 114.2279,
+      "aliases": [
+        "聯合醫院",
+        "uch"
+      ]
+    },
+    {
+      "id": "pmh",
+      "nameZh": "瑪嘉烈醫院",
+      "nameEn": "Princess Margaret Hospital (PMH)",
+      "district": "葵涌",
+      "districtEn": "Kwai Chung",
+      "tag": "醫院",
+      "lat": 22.3404,
+      "lng": 114.1342,
+      "aliases": [
+        "瑪嘉烈",
+        "pmh"
+      ]
+    },
+    {
+      "id": "yan_chai",
+      "nameZh": "仁濟醫院",
+      "nameEn": "Yan Chai Hospital",
+      "district": "荃灣",
+      "districtEn": "Tsuen Wan",
+      "tag": "醫院",
+      "lat": 22.3698,
+      "lng": 114.1195,
+      "aliases": [
+        "仁濟",
+        "ych"
+      ]
+    },
+    {
+      "id": "pwh",
+      "nameZh": "威爾斯親王醫院 (威院)",
+      "nameEn": "Prince of Wales Hospital (PWH)",
+      "district": "沙田",
+      "districtEn": "Sha Tin",
+      "tag": "醫院",
+      "lat": 22.3799,
+      "lng": 114.2016,
+      "aliases": [
+        "威院",
+        "威爾斯",
+        "pwh"
+      ]
+    },
+    {
+      "id": "union_hosp",
+      "nameZh": "仁安醫院",
+      "nameEn": "Union Hospital",
+      "district": "大圍",
+      "districtEn": "Tai Wai",
+      "tag": "醫院",
+      "lat": 22.3649,
+      "lng": 114.1749,
+      "aliases": [
+        "仁安",
+        "union hospital"
+      ]
+    },
+    {
+      "id": "cuhkmc",
+      "nameZh": "香港中文大學醫院 (中大醫院)",
+      "nameEn": "CUHK Medical Centre (CUHKMC)",
+      "district": "沙田",
+      "districtEn": "Sha Tin",
+      "tag": "醫院",
+      "lat": 22.4117,
+      "lng": 114.2121,
+      "aliases": [
+        "中大醫院",
+        "cuhkmc"
+      ]
+    },
+    {
+      "id": "ahnh",
+      "nameZh": "雅麗氏何妙齡那打素醫院 (大埔那打素)",
+      "nameEn": "Alice Ho Miu Ling Nethersole Hospital",
+      "district": "大埔",
+      "districtEn": "Tai Po",
+      "tag": "醫院",
+      "lat": 22.4589,
+      "lng": 114.1746,
+      "aliases": [
+        "那打素醫院",
+        "大埔那打素",
+        "ahnh",
+        "nethersole"
+      ]
+    },
+    {
+      "id": "ndh",
+      "nameZh": "北區醫院",
+      "nameEn": "North District Hospital (NDH)",
+      "district": "上水",
+      "districtEn": "Sheung Shui",
+      "tag": "醫院",
+      "lat": 22.4968,
+      "lng": 114.1246,
+      "aliases": [
+        "ndh"
+      ]
+    },
+    {
+      "id": "tkoh",
+      "nameZh": "將軍澳醫院",
+      "nameEn": "Tseung Kwan O Hospital (TKOH)",
+      "district": "將軍澳",
+      "districtEn": "Tseung Kwan O",
+      "tag": "醫院",
+      "lat": 22.3179,
+      "lng": 114.2702,
+      "aliases": [
+        "tkoh"
+      ]
+    },
+    {
+      "id": "tmh",
+      "nameZh": "屯門醫院",
+      "nameEn": "Tuen Mun Hospital (TMH)",
+      "district": "屯門",
+      "districtEn": "Tuen Mun",
+      "tag": "醫院",
+      "lat": 22.4071,
+      "lng": 113.9756,
+      "aliases": [
+        "屯院",
+        "tmh"
+      ]
+    },
+    {
+      "id": "poh",
+      "nameZh": "博愛醫院",
+      "nameEn": "Pok Oi Hospital (POH)",
+      "district": "元朗",
+      "districtEn": "Yuen Long",
+      "tag": "醫院",
+      "lat": 22.4454,
+      "lng": 114.0419,
+      "aliases": [
+        "博愛",
+        "poh"
+      ]
+    },
+    {
+      "id": "tswh",
+      "nameZh": "天水圍醫院",
+      "nameEn": "Tin Shui Wai Hospital (TSWH)",
+      "district": "天水圍",
+      "districtEn": "Tin Shui Wai",
+      "tag": "醫院",
+      "lat": 22.4586,
+      "lng": 113.9958,
+      "aliases": [
+        "tswh"
+      ]
+    },
+    {
+      "id": "nlth",
+      "nameZh": "北大嶼山醫院",
+      "nameEn": "North Lantau Hospital (NLTH)",
+      "district": "東涌",
+      "districtEn": "Tung Chung",
+      "tag": "醫院",
+      "lat": 22.282,
+      "lng": 113.939,
+      "aliases": [
+        "nlth"
+      ]
+    },
+    {
+      "id": "hku",
+      "nameZh": "香港大學 (HKU)",
+      "nameEn": "The University of Hong Kong (HKU)",
+      "district": "薄扶林",
+      "districtEn": "Pok Fu Lam",
+      "tag": "大學",
+      "lat": 22.283,
+      "lng": 114.1371,
+      "aliases": [
+        "港大",
+        "hku",
+        "hong kong university"
+      ]
+    },
+    {
+      "id": "cuhk",
+      "nameZh": "香港中文大學 (中大)",
+      "nameEn": "The Chinese University of Hong Kong (CUHK)",
+      "district": "沙田",
+      "districtEn": "Sha Tin",
+      "tag": "大學",
+      "lat": 22.4196,
+      "lng": 114.2068,
+      "aliases": [
+        "中大",
+        "cuhk",
+        "chinese university"
+      ]
+    },
+    {
+      "id": "hkust",
+      "nameZh": "香港科技大學 (科大)",
+      "nameEn": "Hong Kong University of Science and Technology (HKUST)",
+      "district": "清水灣",
+      "districtEn": "Clear Water Bay",
+      "tag": "大學",
+      "lat": 22.3364,
+      "lng": 114.2655,
+      "aliases": [
+        "科大",
+        "hkust",
+        "ust"
+      ]
+    },
+    {
+      "id": "polyu",
+      "nameZh": "香港理工大學 (理大)",
+      "nameEn": "The Hong Kong Polytechnic University (PolyU)",
+      "district": "紅磡",
+      "districtEn": "Hung Hom",
+      "tag": "大學",
+      "lat": 22.3046,
+      "lng": 114.1796,
+      "aliases": [
+        "理大",
+        "polyu",
+        "poly"
+      ]
+    },
+    {
+      "id": "cityu",
+      "nameZh": "香港城市大學 (城大)",
+      "nameEn": "City University of Hong Kong (CityU)",
+      "district": "九龍塘",
+      "districtEn": "Kowloon Tong",
+      "tag": "大學",
+      "lat": 22.337,
+      "lng": 114.1726,
+      "aliases": [
+        "城大",
+        "cityu"
+      ]
+    },
+    {
+      "id": "hkbu",
+      "nameZh": "香港浸會大學 (浸大)",
+      "nameEn": "Hong Kong Baptist University (HKBU)",
+      "district": "九龍塘",
+      "districtEn": "Kowloon Tong",
+      "tag": "大學",
+      "lat": 22.3404,
+      "lng": 114.1798,
+      "aliases": [
+        "浸大",
+        "hkbu"
+      ]
+    },
+    {
+      "id": "hkmu",
+      "nameZh": "香港都會大學 (都大)",
+      "nameEn": "Hong Kong Metropolitan University (HKMU)",
+      "district": "何文田",
+      "districtEn": "Ho Man Tin",
+      "tag": "大學",
+      "lat": 22.3163,
+      "lng": 114.1801,
+      "aliases": [
+        "都大",
+        "公開大學",
+        "hkmu",
+        "ouhk"
+      ]
+    },
+    {
+      "id": "hsuhk",
+      "nameZh": "香港恒生大學 (恒大)",
+      "nameEn": "The Hang Seng University of Hong Kong (HSUHK)",
+      "district": "沙田",
+      "districtEn": "Sha Tin",
+      "tag": "大學",
+      "lat": 22.3794,
+      "lng": 114.2116,
+      "aliases": [
+        "恒大",
+        "恒生大學",
+        "hsuhk",
+        "hsu"
+      ]
+    },
+    {
+      "id": "hksyu",
+      "nameZh": "香港樹仁大學 (樹仁)",
+      "nameEn": "Hong Kong Shue Yan University (HKSYU)",
+      "district": "北角寶馬山",
+      "districtEn": "Braemar Hill",
+      "tag": "大學",
+      "lat": 22.2862,
+      "lng": 114.1981,
+      "aliases": [
+        "樹仁",
+        "寶馬山",
+        "hksyu",
+        "syu"
+      ]
+    },
+    {
+      "id": "lingnan",
+      "nameZh": "嶺南大學 (嶺大)",
+      "nameEn": "Lingnan University (LU)",
+      "district": "屯門",
+      "districtEn": "Tuen Mun",
+      "tag": "大學",
+      "lat": 22.4106,
+      "lng": 113.9829,
+      "aliases": [
+        "嶺大",
+        "lingnan"
+      ]
+    },
+    {
+      "id": "eduhk",
+      "nameZh": "香港教育大學 (教大)",
+      "nameEn": "The Education University of Hong Kong (EdUHK)",
+      "district": "大埔",
+      "districtEn": "Tai Po",
+      "tag": "大學",
+      "lat": 22.4675,
+      "lng": 114.1941,
+      "aliases": [
+        "教大",
+        "eduhk"
+      ]
+    },
+    {
+      "id": "ive_shatin",
+      "nameZh": "IVE 沙田分校",
+      "nameEn": "IVE (Sha Tin)",
+      "district": "沙田",
+      "districtEn": "Sha Tin",
+      "tag": "大學",
+      "lat": 22.39,
+      "lng": 114.1985,
+      "aliases": [
+        "沙田ive"
+      ]
+    },
+    {
+      "id": "ive_tsingyi",
+      "nameZh": "IVE 青衣分校",
+      "nameEn": "IVE (Tsing Yi)",
+      "district": "青衣",
+      "districtEn": "Tsing Yi",
+      "tag": "大學",
+      "lat": 22.3426,
+      "lng": 114.1066,
+      "aliases": [
+        "青衣ive"
+      ]
+    },
+    {
+      "id": "ive_chaiwan",
+      "nameZh": "IVE 柴灣分校 (THEi)",
+      "nameEn": "IVE (Chai Wan) / THEi Chai Wan",
+      "district": "柴灣",
+      "districtEn": "Chai Wan",
+      "tag": "大學",
+      "lat": 22.2696,
+      "lng": 114.24,
+      "aliases": [
+        "柴灣ive",
+        "thei"
+      ]
+    },
+    {
+      "id": "hkdi_tkl",
+      "nameZh": "香港知專設計學院 (HKDI)",
+      "nameEn": "Hong Kong Design Institute (HKDI)",
+      "district": "調景嶺",
+      "districtEn": "Tiu Keng Leng",
+      "tag": "大學",
+      "lat": 22.3055,
+      "lng": 114.2528,
+      "aliases": [
+        "hkdi",
+        "知專",
+        "李惠利"
+      ]
+    }
+  ]
+}
