@@ -1,0 +1,3510 @@
+{
+  "schemaVersion": 2,
+  "license": "Hong Kong Government Open Data (data.gov.hk) — Transport Department & HKKF",
+  "sources": [
+    "https://data.gov.hk/en-data/dataset/hk-td-wcms_8-ferry-services-tt-ft",
+    "https://data.gov.hk/en-data/dataset/hkkf-hkkfdata-hkkf-eta-data"
+  ],
+  "mappedCount": 42,
+  "unmappedCount": 54,
+  "routes": {
+    "10_露坪街坪洲-新興海傍街長_O": {
+      "opCode": 10,
+      "routeNo": "露坪街坪洲-新興海傍街長",
+      "bound": "O",
+      "tdRouteName": "Peng Chau - Cheung Chau",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "adult": 16.3,
+          "child": 8.1,
+          "elderly": 8.1
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (per bicycle)",
+          "fare": 17.9,
+          "csv": "ferry_pc_mw_cmw_cc_faretable_eng.csv:34"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 105.1,
+          "csv": "ferry_pc_mw_cmw_cc_faretable_eng.csv:40"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_新興海傍街長-露坪街坪洲_I": {
+      "opCode": 10,
+      "routeNo": "新興海傍街長-露坪街坪洲",
+      "bound": "I",
+      "tdRouteName": "Peng Chau - Cheung Chau",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "adult": 16.3,
+          "child": 8.1,
+          "elderly": 8.1
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (per bicycle)",
+          "fare": 17.9,
+          "csv": "ferry_pc_mw_cmw_cc_faretable_eng.csv:34"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 105.1,
+          "csv": "ferry_pc_mw_cmw_cc_faretable_eng.csv:40"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_大嶼山梅窩路-新興海傍街長_O": {
+      "opCode": 10,
+      "routeNo": "大嶼山梅窩路-新興海傍街長",
+      "bound": "O",
+      "tdRouteName": "Mui Wo - Cheung Chau",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "adult": 16.3,
+          "child": 8.1,
+          "elderly": 8.1
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (per bicycle)",
+          "fare": 17.9,
+          "csv": "ferry_pc_mw_cmw_cc_faretable_eng.csv:36"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 94.8,
+          "csv": "ferry_pc_mw_cmw_cc_faretable_eng.csv:42"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_露坪街坪洲-大嶼山梅窩路_O": {
+      "opCode": 10,
+      "routeNo": "露坪街坪洲-大嶼山梅窩路",
+      "bound": "O",
+      "tdRouteName": "Peng Chau - Mui Wo",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "adult": 16.3,
+          "child": 8.1,
+          "elderly": 8.1
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (per bicycle)",
+          "fare": 17.9,
+          "csv": "ferry_pc_mw_cmw_cc_faretable_eng.csv:32"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 84.2,
+          "csv": "ferry_pc_mw_cmw_cc_faretable_eng.csv:38"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_露坪街坪洲|-大嶼山遊艇徑_O": {
+      "opCode": 10,
+      "routeNo": "露坪街坪洲|-大嶼山遊艇徑",
+      "bound": "O",
+      "tdRouteName": "Peng Chau - Discovery Bay",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Fridays (School Days only)",
+          "dayType": "mon_fri",
+          "adult": 12.0,
+          "child": 6.0,
+          "elderly": 6.0
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Fridays (School Days only)",
+          "dayType": "mon_fri",
+          "passengerRaw": "Bicycle",
+          "fare": 10.0,
+          "csv": "ferry_db_mw_faretable_eng.csv:35"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Fridays (School Days only)",
+          "dayType": "mon_fri",
+          "passengerRaw": "Monthly Ticket (bicycle)",
+          "fare": 100.0,
+          "csv": "ferry_db_mw_faretable_eng.csv:36"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_大嶼山遊艇徑-露坪街坪洲|_I": {
+      "opCode": 10,
+      "routeNo": "大嶼山遊艇徑-露坪街坪洲|",
+      "bound": "I",
+      "tdRouteName": "Peng Chau - Discovery Bay",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Fridays (School Days only)",
+          "dayType": "mon_fri",
+          "adult": 12.0,
+          "child": 6.0,
+          "elderly": 6.0
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Fridays (School Days only)",
+          "dayType": "mon_fri",
+          "passengerRaw": "Bicycle",
+          "fare": 10.0,
+          "csv": "ferry_db_mw_faretable_eng.csv:35"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Fridays (School Days only)",
+          "dayType": "mon_fri",
+          "passengerRaw": "Monthly Ticket (bicycle)",
+          "fare": 100.0,
+          "csv": "ferry_db_mw_faretable_eng.csv:36"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_大嶼山遊艇徑-大嶼山梅窩路_O": {
+      "opCode": 10,
+      "routeNo": "大嶼山遊艇徑-大嶼山梅窩路",
+      "bound": "O",
+      "tdRouteName": "Discovery Bay - Mui Wo",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Fridays (School Days only)",
+          "dayType": "mon_fri",
+          "adult": 12.0,
+          "child": 6.0,
+          "elderly": 6.0
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Saturdays(except Public Holidays)",
+          "dayType": "sat",
+          "adult": 12.0,
+          "child": 6.0,
+          "elderly": 6.0
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and Public Holidays",
+          "dayType": "sun_ph",
+          "adult": 15.0,
+          "child": 7.5,
+          "elderly": 7.5
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Fridays (School Days only)",
+          "dayType": "mon_fri",
+          "passengerRaw": "Bicycle",
+          "fare": 10.0,
+          "csv": "ferry_db_mw_faretable_eng.csv:7"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Fridays (School Days only)",
+          "dayType": "mon_fri",
+          "passengerRaw": "Monthly Ticket (bicycle)",
+          "fare": 100.0,
+          "csv": "ferry_db_mw_faretable_eng.csv:8"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Saturdays(except Public Holidays)",
+          "dayType": "sat",
+          "passengerRaw": "Bicycle",
+          "fare": 10.0,
+          "csv": "ferry_db_mw_faretable_eng.csv:14"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Saturdays(except Public Holidays)",
+          "dayType": "sat",
+          "passengerRaw": "Monthly Ticket (bicycle)",
+          "fare": 100.0,
+          "csv": "ferry_db_mw_faretable_eng.csv:15"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and Public Holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Bicycle",
+          "fare": 10.0,
+          "csv": "ferry_db_mw_faretable_eng.csv:21"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and Public Holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Monthly Ticket (bicycle)",
+          "fare": 100.0,
+          "csv": "ferry_db_mw_faretable_eng.csv:22"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_大嶼山梅窩路-大嶼山遊艇徑_I": {
+      "opCode": 10,
+      "routeNo": "大嶼山梅窩路-大嶼山遊艇徑",
+      "bound": "I",
+      "tdRouteName": "Discovery Bay - Mui Wo",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Fridays (School Days only)",
+          "dayType": "mon_fri",
+          "adult": 12.0,
+          "child": 6.0,
+          "elderly": 6.0
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Saturdays(except Public Holidays)",
+          "dayType": "sat",
+          "adult": 12.0,
+          "child": 6.0,
+          "elderly": 6.0
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and Public Holidays",
+          "dayType": "sun_ph",
+          "adult": 15.0,
+          "child": 7.5,
+          "elderly": 7.5
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Fridays (School Days only)",
+          "dayType": "mon_fri",
+          "passengerRaw": "Bicycle",
+          "fare": 10.0,
+          "csv": "ferry_db_mw_faretable_eng.csv:7"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Fridays (School Days only)",
+          "dayType": "mon_fri",
+          "passengerRaw": "Monthly Ticket (bicycle)",
+          "fare": 100.0,
+          "csv": "ferry_db_mw_faretable_eng.csv:8"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Saturdays(except Public Holidays)",
+          "dayType": "sat",
+          "passengerRaw": "Bicycle",
+          "fare": 10.0,
+          "csv": "ferry_db_mw_faretable_eng.csv:14"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Saturdays(except Public Holidays)",
+          "dayType": "sat",
+          "passengerRaw": "Monthly Ticket (bicycle)",
+          "fare": 100.0,
+          "csv": "ferry_db_mw_faretable_eng.csv:15"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and Public Holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Bicycle",
+          "fare": 10.0,
+          "csv": "ferry_db_mw_faretable_eng.csv:21"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and Public Holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Monthly Ticket (bicycle)",
+          "fare": 100.0,
+          "csv": "ferry_db_mw_faretable_eng.csv:22"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_民光街中環三-大嶼山愉景灣_O": {
+      "opCode": 10,
+      "routeNo": "民光街中環三-大嶼山愉景灣",
+      "bound": "O",
+      "tdRouteName": "Central - Discovery Bay",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "adult": 55.8,
+          "child": 27.9,
+          "elderly": 27.9
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Saturdays, Sundays and statutory holidays",
+          "dayType": "sat_sun_ph",
+          "passengerRaw": "Foreign Domestic Helpers employed by Discovery Bay Residents",
+          "fare": 30.0,
+          "csv": "ferry_central_db_faretable_eng.csv:19"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_大嶼山愉景灣-民光街中環三_I": {
+      "opCode": 10,
+      "routeNo": "大嶼山愉景灣-民光街中環三",
+      "bound": "I",
+      "tdRouteName": "Central - Discovery Bay",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "adult": 55.8,
+          "child": 27.9,
+          "elderly": 27.9
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Saturdays, Sundays and statutory holidays",
+          "dayType": "sat_sun_ph",
+          "passengerRaw": "Foreign Domestic Helpers employed by Discovery Bay Residents",
+          "fare": 30.0,
+          "csv": "ferry_central_db_faretable_eng.csv:19"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_香港仔|香港-南丫島索罟灣_O": {
+      "opCode": 10,
+      "routeNo": "香港仔|香港-南丫島索罟灣",
+      "bound": "O",
+      "tdRouteName": "Aberdeen - Sok Kwu Wan",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 15.0,
+          "child": 7.4,
+          "elderly": 7.4
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 22.4,
+          "child": 11.2,
+          "elderly": 11.2
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Freight (per 0.11 cubic metre)",
+          "fare": 13.7,
+          "csv": "ferry_abd_skw_faretable_eng.csv:12"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Freight (per 0.11 cubic metre)",
+          "fare": 13.7,
+          "csv": "ferry_abd_skw_faretable_eng.csv:13"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_南丫島索罟灣-香港仔|香港_I": {
+      "opCode": 10,
+      "routeNo": "南丫島索罟灣-香港仔|香港",
+      "bound": "I",
+      "tdRouteName": "Aberdeen - Sok Kwu Wan",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 15.0,
+          "child": 7.4,
+          "elderly": 7.4
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 22.4,
+          "child": 11.2,
+          "elderly": 11.2
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Freight (per 0.11 cubic metre)",
+          "fare": 13.7,
+          "csv": "ferry_abd_skw_faretable_eng.csv:12"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Freight (per 0.11 cubic metre)",
+          "fare": 13.7,
+          "csv": "ferry_abd_skw_faretable_eng.csv:13"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_香港仔|香港-南丫島榕樹灣_O": {
+      "opCode": 10,
+      "routeNo": "香港仔|香港-南丫島榕樹灣",
+      "bound": "O",
+      "tdRouteName": "Aberdeen - Yung Shue Wan",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 19.0,
+          "child": 9.5,
+          "elderly": 9.5
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 21.0,
+          "child": 10.5,
+          "elderly": 10.5
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Bicycle (per bicycle)",
+          "fare": 10.0,
+          "csv": "ferry_abd_ysw_faretable_eng.csv:32"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Bicycle (per bicycle)",
+          "fare": 12.0,
+          "csv": "ferry_abd_ysw_faretable_eng.csv:33"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Monthly Ticket",
+          "fare": 780.0,
+          "csv": "ferry_abd_ysw_faretable_eng.csv:34"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Monthly Ticket",
+          "fare": 780.0,
+          "csv": "ferry_abd_ysw_faretable_eng.csv:35"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 110.0,
+          "csv": "ferry_abd_ysw_faretable_eng.csv:36"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 110.0,
+          "csv": "ferry_abd_ysw_faretable_eng.csv:37"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_南丫島榕樹灣-香港仔|香港_I": {
+      "opCode": 10,
+      "routeNo": "南丫島榕樹灣-香港仔|香港",
+      "bound": "I",
+      "tdRouteName": "Aberdeen - Yung Shue Wan",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 19.0,
+          "child": 9.5,
+          "elderly": 9.5
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 21.0,
+          "child": 10.5,
+          "elderly": 10.5
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Bicycle (per bicycle)",
+          "fare": 10.0,
+          "csv": "ferry_abd_ysw_faretable_eng.csv:32"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Bicycle (per bicycle)",
+          "fare": 12.0,
+          "csv": "ferry_abd_ysw_faretable_eng.csv:33"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Monthly Ticket",
+          "fare": 780.0,
+          "csv": "ferry_abd_ysw_faretable_eng.csv:34"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Monthly Ticket",
+          "fare": 780.0,
+          "csv": "ferry_abd_ysw_faretable_eng.csv:35"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 110.0,
+          "csv": "ferry_abd_ysw_faretable_eng.csv:36"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 110.0,
+          "csv": "ferry_abd_ysw_faretable_eng.csv:37"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_民光街中環五-新興海傍街長_O": {
+      "opCode": 10,
+      "routeNo": "民光街中環五-新興海傍街長",
+      "bound": "O",
+      "tdRouteName": "Central - Cheung Chau",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 16.7,
+          "child": 8.3,
+          "elderly": 8.3,
+          "journeyMin": 60
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Deluxe",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 26.1,
+          "child": 13.0,
+          "elderly": 13.0,
+          "journeyMin": 60
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Fast",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 32.9,
+          "child": 16.4,
+          "elderly": 16.4,
+          "journeyMin": 40
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 24.8,
+          "child": 12.4,
+          "elderly": 12.4,
+          "journeyMin": 60
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Deluxe",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 38.0,
+          "child": 19.0,
+          "elderly": 19.0,
+          "journeyMin": 60
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Fast",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 47.6,
+          "child": 23.8,
+          "elderly": 23.8,
+          "journeyMin": 40
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Adult",
+          "fare": 32.0,
+          "csv": "ferry_central_cc_faretable_eng.csv:32"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Deluxe",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Adult",
+          "fare": 50.8,
+          "csv": "ferry_central_cc_faretable_eng.csv:33"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Fast",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Adult",
+          "fare": 64.4,
+          "csv": "ferry_central_cc_faretable_eng.csv:34"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 16.0,
+          "csv": "ferry_central_cc_faretable_eng.csv:35"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Deluxe",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 25.4,
+          "csv": "ferry_central_cc_faretable_eng.csv:36"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Fast",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 32.2,
+          "csv": "ferry_central_cc_faretable_eng.csv:37"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Passenger aged 65 or above",
+          "fare": 16.0,
+          "csv": "ferry_central_cc_faretable_eng.csv:38"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Deluxe",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Passenger aged 65 or above",
+          "fare": 25.4,
+          "csv": "ferry_central_cc_faretable_eng.csv:39"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Fast",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Passenger aged 65 or above",
+          "fare": 32.2,
+          "csv": "ferry_central_cc_faretable_eng.csv:40"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Passenger with disabilities",
+          "fare": 16.0,
+          "csv": "ferry_central_cc_faretable_eng.csv:41"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Deluxe",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Passenger with disabilities",
+          "fare": 25.4,
+          "csv": "ferry_central_cc_faretable_eng.csv:42"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Fast",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Passenger with disabilities",
+          "fare": 32.2,
+          "csv": "ferry_central_cc_faretable_eng.csv:43"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_cc_faretable_eng.csv:44"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Deluxe",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_cc_faretable_eng.csv:45"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Fast",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_cc_faretable_eng.csv:46"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Monthly Ticket",
+          "fare": 626.8,
+          "csv": "ferry_central_cc_faretable_eng.csv:47"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Monthly Ticket",
+          "fare": 626.8,
+          "csv": "ferry_central_cc_faretable_eng.csv:48"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Student Monthly Ticket",
+          "fare": 438.7,
+          "csv": "ferry_central_cc_faretable_eng.csv:49"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Student Monthly Ticket",
+          "fare": 438.7,
+          "csv": "ferry_central_cc_faretable_eng.csv:50"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Multi-ride Ticket (20 trips)",
+          "fare": 306.2,
+          "csv": "ferry_central_cc_faretable_eng.csv:51"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Multi-ride Ticket (12 trips)",
+          "fare": 183.7,
+          "csv": "ferry_central_cc_faretable_eng.csv:52"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Multi-ride Ticket (6 trips)",
+          "fare": 93.4,
+          "csv": "ferry_central_cc_faretable_eng.csv:53"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Bicycle (per bicycle)",
+          "fare": 27.6,
+          "csv": "ferry_central_cc_faretable_eng.csv:54"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Bicycle (per bicycle)",
+          "fare": 27.6,
+          "csv": "ferry_central_cc_faretable_eng.csv:55"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 252.3,
+          "csv": "ferry_central_cc_faretable_eng.csv:56"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 252.3,
+          "csv": "ferry_central_cc_faretable_eng.csv:57"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_新興海傍街長-民光街中環五_I": {
+      "opCode": 10,
+      "routeNo": "新興海傍街長-民光街中環五",
+      "bound": "I",
+      "tdRouteName": "Central - Cheung Chau",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 16.7,
+          "child": 8.3,
+          "elderly": 8.3,
+          "journeyMin": 60
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Deluxe",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 26.1,
+          "child": 13.0,
+          "elderly": 13.0,
+          "journeyMin": 60
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Fast",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 32.9,
+          "child": 16.4,
+          "elderly": 16.4,
+          "journeyMin": 40
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 24.8,
+          "child": 12.4,
+          "elderly": 12.4,
+          "journeyMin": 60
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Deluxe",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 38.0,
+          "child": 19.0,
+          "elderly": 19.0,
+          "journeyMin": 60
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Fast",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 47.6,
+          "child": 23.8,
+          "elderly": 23.8,
+          "journeyMin": 40
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Adult",
+          "fare": 32.0,
+          "csv": "ferry_central_cc_faretable_eng.csv:32"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Deluxe",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Adult",
+          "fare": 50.8,
+          "csv": "ferry_central_cc_faretable_eng.csv:33"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Fast",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Adult",
+          "fare": 64.4,
+          "csv": "ferry_central_cc_faretable_eng.csv:34"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 16.0,
+          "csv": "ferry_central_cc_faretable_eng.csv:35"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Deluxe",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 25.4,
+          "csv": "ferry_central_cc_faretable_eng.csv:36"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Fast",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 32.2,
+          "csv": "ferry_central_cc_faretable_eng.csv:37"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Passenger aged 65 or above",
+          "fare": 16.0,
+          "csv": "ferry_central_cc_faretable_eng.csv:38"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Deluxe",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Passenger aged 65 or above",
+          "fare": 25.4,
+          "csv": "ferry_central_cc_faretable_eng.csv:39"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Fast",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Passenger aged 65 or above",
+          "fare": 32.2,
+          "csv": "ferry_central_cc_faretable_eng.csv:40"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Passenger with disabilities",
+          "fare": 16.0,
+          "csv": "ferry_central_cc_faretable_eng.csv:41"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Deluxe",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Passenger with disabilities",
+          "fare": 25.4,
+          "csv": "ferry_central_cc_faretable_eng.csv:42"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Fast",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Passenger with disabilities",
+          "fare": 32.2,
+          "csv": "ferry_central_cc_faretable_eng.csv:43"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_cc_faretable_eng.csv:44"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Deluxe",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_cc_faretable_eng.csv:45"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Fast",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_cc_faretable_eng.csv:46"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Monthly Ticket",
+          "fare": 626.8,
+          "csv": "ferry_central_cc_faretable_eng.csv:47"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Monthly Ticket",
+          "fare": 626.8,
+          "csv": "ferry_central_cc_faretable_eng.csv:48"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Student Monthly Ticket",
+          "fare": 438.7,
+          "csv": "ferry_central_cc_faretable_eng.csv:49"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Student Monthly Ticket",
+          "fare": 438.7,
+          "csv": "ferry_central_cc_faretable_eng.csv:50"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Multi-ride Ticket (20 trips)",
+          "fare": 306.2,
+          "csv": "ferry_central_cc_faretable_eng.csv:51"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Multi-ride Ticket (12 trips)",
+          "fare": 183.7,
+          "csv": "ferry_central_cc_faretable_eng.csv:52"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Multi-ride Ticket (6 trips)",
+          "fare": 93.4,
+          "csv": "ferry_central_cc_faretable_eng.csv:53"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Bicycle (per bicycle)",
+          "fare": 27.6,
+          "csv": "ferry_central_cc_faretable_eng.csv:54"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Bicycle (per bicycle)",
+          "fare": 27.6,
+          "csv": "ferry_central_cc_faretable_eng.csv:55"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 252.3,
+          "csv": "ferry_central_cc_faretable_eng.csv:56"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 252.3,
+          "csv": "ferry_central_cc_faretable_eng.csv:57"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_民光街中環六-大嶼山梅窩路_O": {
+      "opCode": 10,
+      "routeNo": "民光街中環六-大嶼山梅窩路",
+      "bound": "O",
+      "tdRouteName": "Central - Mui Wo",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 33.5,
+          "child": 16.7,
+          "elderly": 16.7
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 48.5,
+          "child": 24.2,
+          "elderly": 24.2
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Adult",
+          "fare": 57.2,
+          "csv": "ferry_central_mw_faretable_eng.csv:12"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 28.6,
+          "csv": "ferry_central_mw_faretable_eng.csv:13"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Passenger aged 65 or above",
+          "fare": 28.6,
+          "csv": "ferry_central_mw_faretable_eng.csv:14"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Passenger with disabilities",
+          "fare": 28.6,
+          "csv": "ferry_central_mw_faretable_eng.csv:15"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_mw_faretable_eng.csv:16"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Monthly Ticket",
+          "fare": 652.8,
+          "csv": "ferry_central_mw_faretable_eng.csv:17"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Student Monthly Ticket",
+          "fare": 456.8,
+          "csv": "ferry_central_mw_faretable_eng.csv:18"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Multi-Ride Ticket (20 Trips)",
+          "fare": 355.8,
+          "csv": "ferry_central_mw_faretable_eng.csv:19"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Multi-Ride Ticket (12 Trips)",
+          "fare": 213.5,
+          "csv": "ferry_central_mw_faretable_eng.csv:20"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Multi-Ride Ticket (6 Trips)",
+          "fare": 193.0,
+          "csv": "ferry_central_mw_faretable_eng.csv:21"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (per bicycle)",
+          "fare": 26.3,
+          "csv": "ferry_central_mw_faretable_eng.csv:22"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 241.2,
+          "csv": "ferry_central_mw_faretable_eng.csv:23"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_大嶼山梅窩路-民光街中環六_I": {
+      "opCode": 10,
+      "routeNo": "大嶼山梅窩路-民光街中環六",
+      "bound": "I",
+      "tdRouteName": "Central - Mui Wo",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 33.5,
+          "child": 16.7,
+          "elderly": 16.7
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 48.5,
+          "child": 24.2,
+          "elderly": 24.2
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Adult",
+          "fare": 57.2,
+          "csv": "ferry_central_mw_faretable_eng.csv:12"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 28.6,
+          "csv": "ferry_central_mw_faretable_eng.csv:13"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Passenger aged 65 or above",
+          "fare": 28.6,
+          "csv": "ferry_central_mw_faretable_eng.csv:14"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Passenger with disabilities",
+          "fare": 28.6,
+          "csv": "ferry_central_mw_faretable_eng.csv:15"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_mw_faretable_eng.csv:16"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Monthly Ticket",
+          "fare": 652.8,
+          "csv": "ferry_central_mw_faretable_eng.csv:17"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Student Monthly Ticket",
+          "fare": 456.8,
+          "csv": "ferry_central_mw_faretable_eng.csv:18"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Multi-Ride Ticket (20 Trips)",
+          "fare": 355.8,
+          "csv": "ferry_central_mw_faretable_eng.csv:19"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Multi-Ride Ticket (12 Trips)",
+          "fare": 213.5,
+          "csv": "ferry_central_mw_faretable_eng.csv:20"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Multi-Ride Ticket (6 Trips)",
+          "fare": 193.0,
+          "csv": "ferry_central_mw_faretable_eng.csv:21"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (per bicycle)",
+          "fare": 26.3,
+          "csv": "ferry_central_mw_faretable_eng.csv:22"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 241.2,
+          "csv": "ferry_central_mw_faretable_eng.csv:23"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_民光街中環六-露坪街坪洲_O": {
+      "opCode": 10,
+      "routeNo": "民光街中環六-露坪街坪洲",
+      "bound": "O",
+      "tdRouteName": "Central - Peng Chau",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 31.9,
+          "child": 15.9,
+          "elderly": 15.9
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 46.6,
+          "child": 23.3,
+          "elderly": 23.3
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Adult",
+          "fare": 44.7,
+          "csv": "ferry_central_pc_faretable_eng.csv:12"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 22.3,
+          "csv": "ferry_central_pc_faretable_eng.csv:13"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Person aged 65 or above",
+          "fare": 22.3,
+          "csv": "ferry_central_pc_faretable_eng.csv:14"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Person with disabilities",
+          "fare": 22.3,
+          "csv": "ferry_central_pc_faretable_eng.csv:15"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_pc_faretable_eng.csv:16"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Adult",
+          "fare": 44.7,
+          "csv": "ferry_central_pc_faretable_eng.csv:17"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 22.3,
+          "csv": "ferry_central_pc_faretable_eng.csv:18"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Person aged 65 or above",
+          "fare": 22.3,
+          "csv": "ferry_central_pc_faretable_eng.csv:19"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Person with disabilities",
+          "fare": 22.3,
+          "csv": "ferry_central_pc_faretable_eng.csv:20"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_pc_faretable_eng.csv:21"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Monthly Ticket",
+          "fare": 730.0,
+          "csv": "ferry_central_pc_faretable_eng.csv:22"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Student Monthly Ticket",
+          "fare": 511.0,
+          "csv": "ferry_central_pc_faretable_eng.csv:23"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Multi-ride Ticket (10 trips)",
+          "fare": 188.0,
+          "csv": "ferry_central_pc_faretable_eng.csv:24"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (each)",
+          "fare": 17.4,
+          "csv": "ferry_central_pc_faretable_eng.csv:25"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 161.3,
+          "csv": "ferry_central_pc_faretable_eng.csv:26"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_露坪街坪洲-民光街中環六_I": {
+      "opCode": 10,
+      "routeNo": "露坪街坪洲-民光街中環六",
+      "bound": "I",
+      "tdRouteName": "Central - Peng Chau",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 31.9,
+          "child": 15.9,
+          "elderly": 15.9
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 46.6,
+          "child": 23.3,
+          "elderly": 23.3
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Adult",
+          "fare": 44.7,
+          "csv": "ferry_central_pc_faretable_eng.csv:12"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 22.3,
+          "csv": "ferry_central_pc_faretable_eng.csv:13"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Person aged 65 or above",
+          "fare": 22.3,
+          "csv": "ferry_central_pc_faretable_eng.csv:14"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Person with disabilities",
+          "fare": 22.3,
+          "csv": "ferry_central_pc_faretable_eng.csv:15"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_pc_faretable_eng.csv:16"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Adult",
+          "fare": 44.7,
+          "csv": "ferry_central_pc_faretable_eng.csv:17"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 22.3,
+          "csv": "ferry_central_pc_faretable_eng.csv:18"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Person aged 65 or above",
+          "fare": 22.3,
+          "csv": "ferry_central_pc_faretable_eng.csv:19"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Person with disabilities",
+          "fare": 22.3,
+          "csv": "ferry_central_pc_faretable_eng.csv:20"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_pc_faretable_eng.csv:21"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Monthly Ticket",
+          "fare": 730.0,
+          "csv": "ferry_central_pc_faretable_eng.csv:22"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Student Monthly Ticket",
+          "fare": 511.0,
+          "csv": "ferry_central_pc_faretable_eng.csv:23"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Multi-ride Ticket (10 trips)",
+          "fare": 188.0,
+          "csv": "ferry_central_pc_faretable_eng.csv:24"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (each)",
+          "fare": 17.4,
+          "csv": "ferry_central_pc_faretable_eng.csv:25"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 161.3,
+          "csv": "ferry_central_pc_faretable_eng.csv:26"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_民光街中環四-南丫島索罟灣_O": {
+      "opCode": 10,
+      "routeNo": "民光街中環四-南丫島索罟灣",
+      "bound": "O",
+      "tdRouteName": "Central - Sok Kwu Wan",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 30.9,
+          "child": 15.4,
+          "elderly": 15.4
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 43.5,
+          "child": 21.7,
+          "elderly": 21.7
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Adult",
+          "fare": 53.9,
+          "csv": "ferry_central_skw_faretable_eng.csv:12"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 26.9,
+          "csv": "ferry_central_skw_faretable_eng.csv:13"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Person aged 65 or above",
+          "fare": 26.9,
+          "csv": "ferry_central_skw_faretable_eng.csv:14"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Person with disabilities",
+          "fare": 26.9,
+          "csv": "ferry_central_skw_faretable_eng.csv:15"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_skw_faretable_eng.csv:16"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Adult",
+          "fare": 53.9,
+          "csv": "ferry_central_skw_faretable_eng.csv:17"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 26.9,
+          "csv": "ferry_central_skw_faretable_eng.csv:18"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Person aged 65 or above",
+          "fare": 26.9,
+          "csv": "ferry_central_skw_faretable_eng.csv:19"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Person with disabilities",
+          "fare": 26.9,
+          "csv": "ferry_central_skw_faretable_eng.csv:20"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_skw_faretable_eng.csv:21"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Monthly Ticket",
+          "fare": 893.0,
+          "csv": "ferry_central_skw_faretable_eng.csv:22"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Student Monthly Ticket",
+          "fare": 625.0,
+          "csv": "ferry_central_skw_faretable_eng.csv:23"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Multi-ride Ticket (10 trips)",
+          "fare": 261.0,
+          "csv": "ferry_central_skw_faretable_eng.csv:24"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (each)",
+          "fare": 17.4,
+          "csv": "ferry_central_skw_faretable_eng.csv:25"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 161.3,
+          "csv": "ferry_central_skw_faretable_eng.csv:26"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_南丫島索罟灣-民光街中環四_I": {
+      "opCode": 10,
+      "routeNo": "南丫島索罟灣-民光街中環四",
+      "bound": "I",
+      "tdRouteName": "Central - Sok Kwu Wan",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 30.9,
+          "child": 15.4,
+          "elderly": 15.4
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 43.5,
+          "child": 21.7,
+          "elderly": 21.7
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Adult",
+          "fare": 53.9,
+          "csv": "ferry_central_skw_faretable_eng.csv:12"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 26.9,
+          "csv": "ferry_central_skw_faretable_eng.csv:13"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Person aged 65 or above",
+          "fare": 26.9,
+          "csv": "ferry_central_skw_faretable_eng.csv:14"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Person with disabilities",
+          "fare": 26.9,
+          "csv": "ferry_central_skw_faretable_eng.csv:15"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_skw_faretable_eng.csv:16"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Adult",
+          "fare": 53.9,
+          "csv": "ferry_central_skw_faretable_eng.csv:17"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 26.9,
+          "csv": "ferry_central_skw_faretable_eng.csv:18"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Person aged 65 or above",
+          "fare": 26.9,
+          "csv": "ferry_central_skw_faretable_eng.csv:19"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Person with disabilities",
+          "fare": 26.9,
+          "csv": "ferry_central_skw_faretable_eng.csv:20"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_skw_faretable_eng.csv:21"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Monthly Ticket",
+          "fare": 893.0,
+          "csv": "ferry_central_skw_faretable_eng.csv:22"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Student Monthly Ticket",
+          "fare": 625.0,
+          "csv": "ferry_central_skw_faretable_eng.csv:23"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Multi-ride Ticket (10 trips)",
+          "fare": 261.0,
+          "csv": "ferry_central_skw_faretable_eng.csv:24"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (each)",
+          "fare": 17.4,
+          "csv": "ferry_central_skw_faretable_eng.csv:25"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 161.3,
+          "csv": "ferry_central_skw_faretable_eng.csv:26"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_民光街中環四-南丫島榕樹灣_O": {
+      "opCode": 10,
+      "routeNo": "民光街中環四-南丫島榕樹灣",
+      "bound": "O",
+      "tdRouteName": "Central - Yung Shue Wan",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 24.9,
+          "child": 12.4,
+          "elderly": 12.4
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 34.7,
+          "child": 17.3,
+          "elderly": 17.3
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Adult",
+          "fare": 43.4,
+          "csv": "ferry_central_ysw_faretable_eng.csv:12"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 21.7,
+          "csv": "ferry_central_ysw_faretable_eng.csv:13"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Person aged 65 or above",
+          "fare": 21.7,
+          "csv": "ferry_central_ysw_faretable_eng.csv:14"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Person with disabilities",
+          "fare": 21.7,
+          "csv": "ferry_central_ysw_faretable_eng.csv:15"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_ysw_faretable_eng.csv:16"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Adult",
+          "fare": 43.4,
+          "csv": "ferry_central_ysw_faretable_eng.csv:17"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 21.7,
+          "csv": "ferry_central_ysw_faretable_eng.csv:18"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Person aged 65 or above",
+          "fare": 21.7,
+          "csv": "ferry_central_ysw_faretable_eng.csv:19"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Person with disabilities",
+          "fare": 21.7,
+          "csv": "ferry_central_ysw_faretable_eng.csv:20"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_ysw_faretable_eng.csv:21"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Monthly Ticket",
+          "fare": 839.0,
+          "csv": "ferry_central_ysw_faretable_eng.csv:22"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Student Monthly Ticket",
+          "fare": 586.0,
+          "csv": "ferry_central_ysw_faretable_eng.csv:23"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Multi-ride Ticket (10 trips)",
+          "fare": 211.0,
+          "csv": "ferry_central_ysw_faretable_eng.csv:24"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (each)",
+          "fare": 17.4,
+          "csv": "ferry_central_ysw_faretable_eng.csv:25"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 161.3,
+          "csv": "ferry_central_ysw_faretable_eng.csv:26"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_南丫島榕樹灣-民光街中環四_I": {
+      "opCode": 10,
+      "routeNo": "南丫島榕樹灣-民光街中環四",
+      "bound": "I",
+      "tdRouteName": "Central - Yung Shue Wan",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 24.9,
+          "child": 12.4,
+          "elderly": 12.4
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 34.7,
+          "child": 17.3,
+          "elderly": 17.3
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Adult",
+          "fare": 43.4,
+          "csv": "ferry_central_ysw_faretable_eng.csv:12"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 21.7,
+          "csv": "ferry_central_ysw_faretable_eng.csv:13"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Person aged 65 or above",
+          "fare": 21.7,
+          "csv": "ferry_central_ysw_faretable_eng.csv:14"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Person with disabilities",
+          "fare": 21.7,
+          "csv": "ferry_central_ysw_faretable_eng.csv:15"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Same-day Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_ysw_faretable_eng.csv:16"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Adult",
+          "fare": 43.4,
+          "csv": "ferry_central_ysw_faretable_eng.csv:17"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child (aged 3 years old or above and under 12 years old)",
+          "fare": 21.7,
+          "csv": "ferry_central_ysw_faretable_eng.csv:18"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Person aged 65 or above",
+          "fare": 21.7,
+          "csv": "ferry_central_ysw_faretable_eng.csv:19"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Person with disabilities",
+          "fare": 21.7,
+          "csv": "ferry_central_ysw_faretable_eng.csv:20"
+        },
+        {
+          "ticketType": "Holiday Return Ticket",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Holiday Return Ticket - Child under 3 years old (accompanied by adult)",
+          "fare": 0.0,
+          "csv": "ferry_central_ysw_faretable_eng.csv:21"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Monthly Ticket",
+          "fare": 839.0,
+          "csv": "ferry_central_ysw_faretable_eng.csv:22"
+        },
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Student Monthly Ticket",
+          "fare": 586.0,
+          "csv": "ferry_central_ysw_faretable_eng.csv:23"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Multi-ride Ticket (10 trips)",
+          "fare": 211.0,
+          "csv": "ferry_central_ysw_faretable_eng.csv:24"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (each)",
+          "fare": 17.4,
+          "csv": "ferry_central_ysw_faretable_eng.csv:25"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 161.3,
+          "csv": "ferry_central_ysw_faretable_eng.csv:26"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_珀麗路珀麗灣-民光街中環二_O": {
+      "opCode": 10,
+      "routeNo": "珀麗路珀麗灣-民光街中環二",
+      "bound": "O",
+      "tdRouteName": "Ma Wan - Central",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "adult": 24.1,
+          "child": null,
+          "elderly": 12.1
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Child under 12 years old",
+          "fare": 12.1,
+          "csv": "ferry_mawan_c_faretable_eng.csv:3"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Child under 12 years old",
+          "fare": 18.0,
+          "csv": "ferry_mawan_c_faretable_eng.csv:6"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_民光街中環二-珀麗路珀麗灣_I": {
+      "opCode": 10,
+      "routeNo": "民光街中環二-珀麗路珀麗灣",
+      "bound": "I",
+      "tdRouteName": "Ma Wan - Central",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "adult": 24.1,
+          "child": null,
+          "elderly": 12.1
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Child under 12 years old",
+          "fare": 12.1,
+          "csv": "ferry_mawan_c_faretable_eng.csv:3"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Child under 12 years old",
+          "fare": 18.0,
+          "csv": "ferry_mawan_c_faretable_eng.csv:6"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_珀麗路珀麗灣-荃灣_O": {
+      "opCode": 10,
+      "routeNo": "珀麗路珀麗灣-荃灣",
+      "bound": "O",
+      "tdRouteName": "Ma Wan - Tsuen Wan",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "adult": 10.2,
+          "child": null,
+          "elderly": 5.1
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Child under 12 years old",
+          "fare": 5.1,
+          "csv": "ferry_mawan_tw_faretable_eng.csv:3"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Child under 12 years old",
+          "fare": 6.0,
+          "csv": "ferry_mawan_tw_faretable_eng.csv:6"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_荃灣-珀麗路珀麗灣_I": {
+      "opCode": 10,
+      "routeNo": "荃灣-珀麗路珀麗灣",
+      "bound": "I",
+      "tdRouteName": "Ma Wan - Tsuen Wan",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "adult": 10.2,
+          "child": null,
+          "elderly": 5.1
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Child under 12 years old",
+          "fare": 5.1,
+          "csv": "ferry_mawan_tw_faretable_eng.csv:3"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Child under 12 years old",
+          "fare": 6.0,
+          "csv": "ferry_mawan_tw_faretable_eng.csv:6"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_北角-華信街紅磡_O": {
+      "opCode": 10,
+      "routeNo": "北角-華信街紅磡",
+      "bound": "O",
+      "tdRouteName": "North Point - Hung Hom",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "adult": 10.0,
+          "child": 5.0,
+          "elderly": 5.0
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Monthly ticket",
+          "fare": 400.0,
+          "csv": "ferry_np_hh_faretable_eng.csv:7"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle",
+          "fare": 11.0,
+          "csv": "ferry_np_hh_faretable_eng.csv:8"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 332.6,
+          "csv": "ferry_np_hh_faretable_eng.csv:9"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_華信街紅磡-北角_I": {
+      "opCode": 10,
+      "routeNo": "華信街紅磡-北角",
+      "bound": "I",
+      "tdRouteName": "North Point - Hung Hom",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "adult": 10.0,
+          "child": 5.0,
+          "elderly": 5.0
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Monthly ticket",
+          "fare": 400.0,
+          "csv": "ferry_np_hh_faretable_eng.csv:7"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle",
+          "fare": 11.0,
+          "csv": "ferry_np_hh_faretable_eng.csv:8"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 332.6,
+          "csv": "ferry_np_hh_faretable_eng.csv:9"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_太康街西灣河-榮業街觀塘|_O": {
+      "opCode": 10,
+      "routeNo": "太康街西灣河-榮業街觀塘|",
+      "bound": "O",
+      "tdRouteName": "Sai Wan Ho - Kwun Tong",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "adult": 9.0,
+          "child": 4.5,
+          "elderly": 4.5
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per 60kg or 0.12 cubic metre)",
+          "fare": 10.0,
+          "csv": "ferry_swh_kt_faretable_eng.csv:6"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (per unit)",
+          "fare": 5.0,
+          "csv": "ferry_swh_kt_faretable_eng.csv:7"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_榮業街觀塘|-太康街西灣河_I": {
+      "opCode": 10,
+      "routeNo": "榮業街觀塘|-太康街西灣河",
+      "bound": "I",
+      "tdRouteName": "Sai Wan Ho - Kwun Tong",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "adult": 9.0,
+          "child": 4.5,
+          "elderly": 4.5
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per 60kg or 0.12 cubic metre)",
+          "fare": 10.0,
+          "csv": "ferry_swh_kt_faretable_eng.csv:6"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (per unit)",
+          "fare": 5.0,
+          "csv": "ferry_swh_kt_faretable_eng.csv:7"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_太康街西灣河-崇信街三家村_O": {
+      "opCode": 10,
+      "routeNo": "太康街西灣河-崇信街三家村",
+      "bound": "O",
+      "tdRouteName": "Sai Wan Ho - Sam Ka Tsuen",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "adult": 9.0,
+          "child": 4.5,
+          "elderly": 4.5
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per 60kg or 0.12 cubic metre)",
+          "fare": 10.0,
+          "csv": "ferry_swh_skt_faretable_eng.csv:6"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (per unit)",
+          "fare": 5.0,
+          "csv": "ferry_swh_skt_faretable_eng.csv:7"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_崇信街三家村-太康街西灣河_I": {
+      "opCode": 10,
+      "routeNo": "崇信街三家村-太康街西灣河",
+      "bound": "I",
+      "tdRouteName": "Sai Wan Ho - Sam Ka Tsuen",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "adult": 9.0,
+          "child": 4.5,
+          "elderly": 4.5
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per 60kg or 0.12 cubic metre)",
+          "fare": 10.0,
+          "csv": "ferry_swh_skt_faretable_eng.csv:6"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (per unit)",
+          "fare": 5.0,
+          "csv": "ferry_swh_skt_faretable_eng.csv:7"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_屯門Ｄ泊位-大嶼山大澳海_O": {
+      "opCode": 10,
+      "routeNo": "屯門Ｄ泊位-大嶼山大澳海",
+      "bound": "O",
+      "tdRouteName": "Tuen Mun - Tai O",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Fast",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 32.2,
+          "child": 16.1,
+          "elderly": 16.1,
+          "journeyMin": 53
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Fast",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 38.7,
+          "child": 19.3,
+          "elderly": 19.3,
+          "journeyMin": 53
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 25.8,
+          "child": 12.9,
+          "elderly": 12.9,
+          "journeyMin": 87
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 32.2,
+          "child": 16.1,
+          "elderly": 16.1,
+          "journeyMin": 87
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Fast",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Freight (per 0.5 cubic metre)",
+          "fare": 47.6,
+          "csv": "ferry_tm_tc_slw_to_faretable_eng.csv:17"
+        },
+        {
+          "ticketType": "other",
+          "name": "Fast",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Freight (per 0.5 m3)",
+          "fare": 59.5,
+          "csv": "ferry_tm_tc_slw_to_faretable_eng.csv:43"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Freight (per 0.5 cubic metre)",
+          "fare": 47.6,
+          "csv": "ferry_tm_tc_slw_to_faretable_eng.csv:69"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Freight (per 0.5 m3)",
+          "fare": 59.5,
+          "csv": "ferry_tm_tc_slw_to_faretable_eng.csv:95"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_大嶼山大澳海-屯門Ｄ泊位_I": {
+      "opCode": 10,
+      "routeNo": "大嶼山大澳海-屯門Ｄ泊位",
+      "bound": "I",
+      "tdRouteName": "Tuen Mun - Tai O",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Fast",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 32.2,
+          "child": 16.1,
+          "elderly": 16.1,
+          "journeyMin": 53
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Fast",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 38.7,
+          "child": 19.3,
+          "elderly": 19.3,
+          "journeyMin": 53
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "adult": 25.8,
+          "child": 12.9,
+          "elderly": 12.9,
+          "journeyMin": 87
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "adult": 32.2,
+          "child": 16.1,
+          "elderly": 16.1,
+          "journeyMin": 87
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Fast",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Freight (per 0.5 cubic metre)",
+          "fare": 47.6,
+          "csv": "ferry_tm_tc_slw_to_faretable_eng.csv:17"
+        },
+        {
+          "ticketType": "other",
+          "name": "Fast",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Freight (per 0.5 m3)",
+          "fare": 59.5,
+          "csv": "ferry_tm_tc_slw_to_faretable_eng.csv:43"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Mondays to Saturdays except public holidays",
+          "dayType": "mon_sat",
+          "passengerRaw": "Freight (per 0.5 cubic metre)",
+          "fare": 47.6,
+          "csv": "ferry_tm_tc_slw_to_faretable_eng.csv:69"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Sundays and public holidays",
+          "dayType": "sun_ph",
+          "passengerRaw": "Freight (per 0.5 m3)",
+          "fare": 59.5,
+          "csv": "ferry_tm_tc_slw_to_faretable_eng.csv:95"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "9_中環線_O": {
+      "opCode": 9,
+      "routeNo": "中環線",
+      "bound": "O",
+      "tdRouteName": "Star Ferry - 中環線",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Upper Deck",
+          "rawServiceDate": "Mon-Fri except PH",
+          "dayType": "mon_fri",
+          "adult": 5.0,
+          "child": 2.9,
+          "elderly": 2.9
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Upper Deck",
+          "rawServiceDate": "Sat, Sun & PH",
+          "dayType": "sat_sun_ph",
+          "adult": 6.5,
+          "child": 3.9,
+          "elderly": 3.9
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Lower Deck",
+          "rawServiceDate": "Mon-Fri except PH",
+          "dayType": "mon_fri",
+          "adult": 4.0,
+          "child": 2.8,
+          "elderly": 2.8
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Lower Deck",
+          "rawServiceDate": "Sat, Sun & PH",
+          "dayType": "sat_sun_ph",
+          "adult": 5.6,
+          "child": 3.7,
+          "elderly": 3.7
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "Monthly",
+          "name": "Monthly Ticket",
+          "fare": 190.0
+        },
+        {
+          "ticketType": "other",
+          "name": "4-Day Tourist Ticket",
+          "fare": 50.0
+        }
+      ],
+      "source": "https://www.starferry.com.hk/en/service",
+      "date": "2026-11-28"
+    },
+    "9_中環線_I": {
+      "opCode": 9,
+      "routeNo": "中環線",
+      "bound": "I",
+      "tdRouteName": "Star Ferry - 中環線",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Upper Deck",
+          "rawServiceDate": "Mon-Fri except PH",
+          "dayType": "mon_fri",
+          "adult": 5.0,
+          "child": 2.9,
+          "elderly": 2.9
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Upper Deck",
+          "rawServiceDate": "Sat, Sun & PH",
+          "dayType": "sat_sun_ph",
+          "adult": 6.5,
+          "child": 3.9,
+          "elderly": 3.9
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Lower Deck",
+          "rawServiceDate": "Mon-Fri except PH",
+          "dayType": "mon_fri",
+          "adult": 4.0,
+          "child": 2.8,
+          "elderly": 2.8
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Lower Deck",
+          "rawServiceDate": "Sat, Sun & PH",
+          "dayType": "sat_sun_ph",
+          "adult": 5.6,
+          "child": 3.7,
+          "elderly": 3.7
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "Monthly",
+          "name": "Monthly Ticket",
+          "fare": 190.0
+        },
+        {
+          "ticketType": "other",
+          "name": "4-Day Tourist Ticket",
+          "fare": 50.0
+        }
+      ],
+      "source": "https://www.starferry.com.hk/en/service",
+      "date": "2026-11-28"
+    },
+    "9_灣仔線_O": {
+      "opCode": 9,
+      "routeNo": "灣仔線",
+      "bound": "O",
+      "tdRouteName": "Star Ferry - 灣仔線",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mon-Fri except PH",
+          "dayType": "mon_fri",
+          "adult": 5.0,
+          "child": 2.9,
+          "elderly": 2.9
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sat, Sun & PH",
+          "dayType": "sat_sun_ph",
+          "adult": 6.5,
+          "child": 3.9,
+          "elderly": 3.9
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "Monthly",
+          "name": "Monthly Ticket",
+          "fare": 190.0
+        },
+        {
+          "ticketType": "other",
+          "name": "4-Day Tourist Ticket",
+          "fare": 50.0
+        }
+      ],
+      "source": "https://www.starferry.com.hk/en/service",
+      "date": "2026-11-28"
+    },
+    "9_灣仔線_I": {
+      "opCode": 9,
+      "routeNo": "灣仔線",
+      "bound": "I",
+      "tdRouteName": "Star Ferry - 灣仔線",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Mon-Fri except PH",
+          "dayType": "mon_fri",
+          "adult": 5.0,
+          "child": 2.9,
+          "elderly": 2.9
+        },
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Sat, Sun & PH",
+          "dayType": "sat_sun_ph",
+          "adult": 6.5,
+          "child": 3.9,
+          "elderly": 3.9
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "Monthly",
+          "name": "Monthly Ticket",
+          "fare": 190.0
+        },
+        {
+          "ticketType": "other",
+          "name": "4-Day Tourist Ticket",
+          "fare": 50.0
+        }
+      ],
+      "source": "https://www.starferry.com.hk/en/service",
+      "date": "2026-11-28"
+    },
+    "10_中環八號-紅磡_O": {
+      "opCode": 10,
+      "routeNo": "中環八號-紅磡",
+      "bound": "O",
+      "tdRouteName": "Central - Hung Hom",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "adult": 10.7,
+          "child": 5.3,
+          "elderly": 5.3
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Monthly Pass (unlimited rides within the valid month)",
+          "fare": 290.0,
+          "csv": "ferry_c_hh_faretable_eng.csv:6"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle",
+          "fare": 14.0,
+          "csv": "ferry_c_hh_faretable_eng.csv:7"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per 0.1 cubic metre)",
+          "fare": 20.0,
+          "csv": "ferry_c_hh_faretable_eng.csv:8"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_紅磡-中環八號_I": {
+      "opCode": 10,
+      "routeNo": "紅磡-中環八號",
+      "bound": "I",
+      "tdRouteName": "Central - Hung Hom",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "adult": 10.7,
+          "child": 5.3,
+          "elderly": 5.3
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "Monthly",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Monthly Pass (unlimited rides within the valid month)",
+          "fare": 290.0,
+          "csv": "ferry_c_hh_faretable_eng.csv:6"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle",
+          "fare": 14.0,
+          "csv": "ferry_c_hh_faretable_eng.csv:7"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "Daily",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per 0.1 cubic metre)",
+          "fare": 20.0,
+          "csv": "ferry_c_hh_faretable_eng.csv:8"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    }
+  }
+}

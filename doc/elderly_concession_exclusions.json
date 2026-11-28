@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "updatedAt": "2026-11-24",
+  "note": "不適用港府「兩蚊兩折」長者／樂悠咭優惠之路線。來源：運輸署及勞工及福利局《政府長者及合資格殘疾人士公共交通票價優惠計劃》（2026-04-03 起實施兩蚊兩折），明確排除機場巴士 A/NA 線、馬場路線（848/868/869/872/872X/887/888/889/891/893）、長途巴士新型服務（P960/P968）及特定旅客觀光路線（H1/H2/H2K/H3/H4/HK1）。",
+  "sources": [
+    "https://www.td.gov.hk/tc/gov_public_transport_fare_concession/index.html",
+    "https://www.lwb.gov.hk/tc/highlights/fare_concession/index.html",
+    "https://www.1823.gov.hk/tc/faq/what-are-the-public-transport-modes-and-services-under-the-2-scheme"
+  ],
+  "categories": {
+    "racecourse": [
+      "848",
+      "868",
+      "869",
+      "872",
+      "872X",
+      "887",
+      "888",
+      "889",
+      "891",
+      "893"
+    ],
+    "long_haul": [
+      "P960",
+      "P968"
+    ],
+    "tourist": [
+      "H1",
+      "H2",
+      "H2K",
+      "H3",
+      "H4",
+      "HK1"
+    ]
+  },
+  "patterns": [
+    "^(?:N?A)\\d"
+  ],
+  "todoVerifyCategories": [
+    "Airport A/NA routes (verify any special exemptions)",
+    "Racecourse routes (848/868/869/872/872X/887/888/889/891/893)",
+    "Long-haul new service routes (P960/P968)",
+    "Sightseeing / tourist routes (H1/H2/H2K/H3/H4/HK1)",
+    "Overnight / special ferry classes"
+  ]
+}
