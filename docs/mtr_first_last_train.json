@@ -1,0 +1,100 @@
+{
+  "updatedAt": "2026-11-24",
+  "source": "港鐵官方列車服務時間表 (MTR Official Service Hours & Timetable)",
+  "sourceUrls": [
+    "https://www.mtr.com.hk/ch/customer/services/service_hours_search.php",
+    "https://www.mtr.com.hk/ch/customer/services/timetable_index.html"
+  ],
+  "lines": [
+    {
+      "code": "KTL",
+      "nameZh": "觀塘綫",
+      "nameEn": "Kwun Tong Line",
+      "keywordsZh": ["觀塘綫", "觀塘線"],
+      "keywordsEn": ["kwun tong line"],
+      "upWindow": { "directionZh": "黃埔 → 調景嶺", "firstTrain": "06:10", "lastTrain": "00:40" },
+      "downWindow": { "directionZh": "調景嶺 → 黃埔", "firstTrain": "05:57", "lastTrain": "00:46" }
+    },
+    {
+      "code": "TWL",
+      "nameZh": "荃灣綫",
+      "nameEn": "Tsuen Wan Line",
+      "keywordsZh": ["荃灣綫", "荃灣線"],
+      "keywordsEn": ["tsuen wan line"],
+      "upWindow": { "directionZh": "中環 → 荃灣", "firstTrain": "06:06", "lastTrain": "00:54" },
+      "downWindow": { "directionZh": "荃灣 → 中環", "firstTrain": "06:00", "lastTrain": "00:30" }
+    },
+    {
+      "code": "ISL",
+      "nameZh": "港島綫",
+      "nameEn": "Island Line",
+      "keywordsZh": ["港島綫", "港島線"],
+      "keywordsEn": ["island line"],
+      "upWindow": { "directionZh": "堅尼地城 → 柴灣", "firstTrain": "06:00", "lastTrain": "00:50" },
+      "downWindow": { "directionZh": "柴灣 → 堅尼地城", "firstTrain": "05:55", "lastTrain": "00:35" }
+    },
+    {
+      "code": "SIL",
+      "nameZh": "南港島綫",
+      "nameEn": "South Island Line",
+      "keywordsZh": ["南港島綫", "南港島線"],
+      "keywordsEn": ["south island line"],
+      "upWindow": { "directionZh": "金鐘 → 海怡半島", "firstTrain": "06:11", "lastTrain": "01:05" },
+      "downWindow": { "directionZh": "海怡半島 → 金鐘", "firstTrain": "06:00", "lastTrain": "00:34" }
+    },
+    {
+      "code": "TKL",
+      "nameZh": "將軍澳綫",
+      "nameEn": "Tseung Kwan O Line",
+      "keywordsZh": ["將軍澳綫", "將軍澳線"],
+      "keywordsEn": ["tseung kwan o line"],
+      "upWindow": { "directionZh": "北角 → 寶琳／康城", "firstTrain": "06:13", "lastTrain": "01:12" },
+      "downWindow": { "directionZh": "寶琳／康城 → 北角", "firstTrain": "05:57", "lastTrain": "00:50" }
+    },
+    {
+      "code": "TCL",
+      "nameZh": "東涌綫",
+      "nameEn": "Tung Chung Line",
+      "keywordsZh": ["東涌綫", "東涌線"],
+      "keywordsEn": ["tung chung line"],
+      "upWindow": { "directionZh": "香港 → 東涌", "firstTrain": "06:01", "lastTrain": "00:50" },
+      "downWindow": { "directionZh": "東涌 → 香港", "firstTrain": "06:02", "lastTrain": "00:43" }
+    },
+    {
+      "code": "DRL",
+      "nameZh": "迪士尼綫",
+      "nameEn": "Disneyland Resort Line",
+      "keywordsZh": ["迪士尼綫", "迪士尼線"],
+      "keywordsEn": ["disneyland resort line"],
+      "upWindow": { "directionZh": "欣澳 → 迪士尼", "firstTrain": "06:15", "lastTrain": "00:45" },
+      "downWindow": { "directionZh": "迪士尼 → 欣澳", "firstTrain": "06:20", "lastTrain": "00:40" }
+    },
+    {
+      "code": "EAL",
+      "nameZh": "東鐵綫",
+      "nameEn": "East Rail Line",
+      "keywordsZh": ["東鐵綫", "東鐵線"],
+      "keywordsEn": ["east rail line"],
+      "upWindow": { "directionZh": "金鐘 → 羅湖／上水", "firstTrain": "06:04", "lastTrain": "00:22" },
+      "downWindow": { "directionZh": "上水／羅湖 → 金鐘", "firstTrain": "05:55", "lastTrain": "00:03" }
+    },
+    {
+      "code": "TML",
+      "nameZh": "屯馬綫",
+      "nameEn": "Tuen Ma Line",
+      "keywordsZh": ["屯馬綫", "屯馬線"],
+      "keywordsEn": ["tuen ma line"],
+      "upWindow": { "directionZh": "屯門 → 烏溪沙", "firstTrain": "05:38", "lastTrain": "00:21" },
+      "downWindow": { "directionZh": "烏溪沙 → 屯門", "firstTrain": "05:38", "lastTrain": "00:14" }
+    },
+    {
+      "code": "AEL",
+      "nameZh": "機場快綫",
+      "nameEn": "Airport Express",
+      "keywordsZh": ["機場快綫", "機場快線"],
+      "keywordsEn": ["airport express"],
+      "upWindow": { "directionZh": "香港 → 機場／博覽館", "firstTrain": "05:50", "lastTrain": "00:48" },
+      "downWindow": { "directionZh": "博覽館／機場 → 香港", "firstTrain": "05:54", "lastTrain": "00:48" }
+    }
+  ]
+}
