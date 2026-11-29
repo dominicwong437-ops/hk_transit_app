@@ -19,7 +19,7 @@
           "name": "Ordinary",
           "rawServiceDate": "",
           "dayType": "daily",
-          "adult": 216.3,
+          "adult": 16.3,
           "child": 8.1,
           "elderly": 8.1
         }
@@ -763,7 +763,7 @@
           "name": "Ordinary",
           "rawServiceDate": "Mondays to Saturdays except public holidays",
           "dayType": "mon_sat",
-          "adult": 16.7,
+          "adult": 17.0,
           "child": 8.3,
           "elderly": 8.3,
           "journeyMin": 60
