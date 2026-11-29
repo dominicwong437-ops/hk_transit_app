@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 2,
-  "generatedAt": "2026-11-29T00:18:25Z",
+  "dataVersion": 3,
+  "generatedAt": "2026-11-29T00:28:34Z",
   "files": {
     "ferry_fares.json": {
       "url": "ferry_fares.json",
-      "sha256": "9bf23ef4eee21711d6e3af9e110693d8c2e7c104bf34956b73f3cc1fc369a478",
-      "version": 2,
+      "sha256": "5ba8e3864e184fed63d3f7ec2c949aa064742a11833c9119d66b5fbd0191aa03",
+      "version": 3,
       "minAppSchema": 1
     },
     "bbi_rules_config.json": {

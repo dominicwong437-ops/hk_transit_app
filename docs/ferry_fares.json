@@ -763,7 +763,7 @@
           "name": "Ordinary",
           "rawServiceDate": "Mondays to Saturdays except public holidays",
           "dayType": "mon_sat",
-          "adult": 17.0,
+          "adult": 16.7,
           "child": 8.3,
           "elderly": 8.3,
           "journeyMin": 60
