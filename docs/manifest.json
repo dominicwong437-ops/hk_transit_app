@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 10,
+  "dataVersion": 11,
   "generatedAt": "2026-11-29T00:28:34Z",
   "files": {
     "ferry_fares.json": {
@@ -42,8 +42,8 @@
     "hk_places.json": {
       "url": "hk_places.json",
       "minAppSchema": 1,
-      "sha256": "8b59ed7839ede38da95ae3388613516cf2f5a1438044360436b78e865c685ec0",
-      "version": 7
+      "sha256": "58edd621c931a3c86f4e0da693f7d93f00d5fb62e3ba87f03556c89680a5650e",
+      "version": 8
     },
     "hk_transit_db.bin": {
       "url": "hk_transit_db.bin",
