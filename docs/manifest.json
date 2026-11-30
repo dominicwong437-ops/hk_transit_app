@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 11,
+  "dataVersion": 12,
   "generatedAt": "2026-11-29T00:28:34Z",
   "files": {
     "ferry_fares.json": {
@@ -50,7 +50,7 @@
       "sha256": "c4820366aa7428a9cc0ae81bafcd4443b9013cc2a03958f819c1231e473b07cc",
       "size": 876858,
       "version": 2,
-      "minAppSchema": 1,
+      "minAppSchema": 2,
       "minAppVersion": "1.0.0"
     }
   }
