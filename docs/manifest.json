@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 12,
-  "generatedAt": "2026-11-29T00:28:34Z",
+  "dataVersion": 13,
+  "generatedAt": "2026-12-03T08:48:36Z",
   "files": {
     "ferry_fares.json": {
       "url": "ferry_fares.json",
@@ -33,6 +33,22 @@
       "version": 1,
       "minAppSchema": 1
     },
+    "hk_transit_db.bin": {
+      "url": "hk_transit_db.bin",
+      "sha256": "c4820366aa7428a9cc0ae81bafcd4443b9013cc2a03958f819c1231e473b07cc",
+      "size": 876858,
+      "version": 2,
+      "minAppSchema": 2,
+      "minAppVersion": "1.0.0"
+    },
+    "walk_matrix.bin": {
+      "url": "walk_matrix.bin",
+      "sha256": "eec9b149265f7c64a92a39ee4999c3a38f902f9bdf7a350e0bc078f93bbfa2ef",
+      "size": 1612425,
+      "version": 1,
+      "minAppSchema": 3,
+      "minAppVersion": "1.0.0"
+    },
     "holidays.json": {
       "url": "holidays.json",
       "sha256": "b7b090242b1fc62eff9ecbeec65944be4cc121d6116481d80647b9b4231c933b",
@@ -44,14 +60,6 @@
       "minAppSchema": 1,
       "sha256": "58edd621c931a3c86f4e0da693f7d93f00d5fb62e3ba87f03556c89680a5650e",
       "version": 8
-    },
-    "hk_transit_db.bin": {
-      "url": "hk_transit_db.bin",
-      "sha256": "c4820366aa7428a9cc0ae81bafcd4443b9013cc2a03958f819c1231e473b07cc",
-      "size": 876858,
-      "version": 2,
-      "minAppSchema": 2,
-      "minAppVersion": "1.0.0"
     }
   }
 }
