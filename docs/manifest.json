@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 13,
-  "generatedAt": "2026-12-03T08:48:36Z",
+  "dataVersion": 14,
+  "generatedAt": "2026-12-09T01:08:36Z",
   "files": {
     "ferry_fares.json": {
       "url": "ferry_fares.json",
@@ -43,9 +43,9 @@
     },
     "walk_matrix.bin": {
       "url": "walk_matrix.bin",
-      "sha256": "eec9b149265f7c64a92a39ee4999c3a38f902f9bdf7a350e0bc078f93bbfa2ef",
-      "size": 1612425,
-      "version": 1,
+      "sha256": "f9e069de375b42bd905385983f793a5b1b454defc51a5579578b00618ebb5fd4",
+      "size": 3907337,
+      "version": 12,
       "minAppSchema": 3,
       "minAppVersion": "1.0.0"
     },
