@@ -5,8 +5,8 @@
     "https://data.gov.hk/en-data/dataset/hk-td-wcms_8-ferry-services-tt-ft",
     "https://data.gov.hk/en-data/dataset/hkkf-hkkfdata-hkkf-eta-data"
   ],
-  "mappedCount": 42,
-  "unmappedCount": 54,
+  "mappedCount": 44,
+  "unmappedCount": 58,
   "routes": {
     "10_露坪街坪洲-新興海傍街長_O": {
       "opCode": 10,
@@ -1056,7 +1056,182 @@
         }
       ],
       "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
-      "date": "2025-08-22"
+      "date": "2025-08-22",
+      "timetables": {
+        "Ordinary": [
+          [
+            1,
+            390,
+            1410,
+            60,
+            [
+              390,
+              450,
+              510,
+              570,
+              630,
+              690,
+              750,
+              810,
+              870,
+              930,
+              990,
+              1050,
+              1110,
+              1170,
+              1230,
+              1290,
+              1350,
+              1410
+            ]
+          ],
+          [
+            62,
+            370,
+            1410,
+            60,
+            [
+              370,
+              460,
+              540,
+              615,
+              675,
+              735,
+              795,
+              855,
+              915,
+              975,
+              1040,
+              1080,
+              1125,
+              1180,
+              1230,
+              1290,
+              1350,
+              1410
+            ]
+          ],
+          [
+            64,
+            370,
+            1410,
+            60,
+            [
+              370,
+              460,
+              540,
+              615,
+              675,
+              735,
+              795,
+              855,
+              915,
+              975,
+              1040,
+              1080,
+              1125,
+              1170,
+              1230,
+              1290,
+              1350,
+              1410
+            ]
+          ]
+        ],
+        "Fast": [
+          [
+            1,
+            90,
+            1470,
+            60,
+            [
+              90,
+              255,
+              420,
+              480,
+              540,
+              600,
+              660,
+              720,
+              780,
+              840,
+              900,
+              960,
+              1020,
+              1080,
+              1140,
+              1200,
+              1260,
+              1320,
+              1380,
+              1435,
+              1470
+            ]
+          ],
+          [
+            62,
+            90,
+            1470,
+            60,
+            [
+              90,
+              255,
+              420,
+              480,
+              520,
+              585,
+              645,
+              705,
+              765,
+              825,
+              885,
+              945,
+              1005,
+              1060,
+              1100,
+              1110,
+              1140,
+              1155,
+              1200,
+              1260,
+              1320,
+              1380,
+              1425,
+              1470
+            ]
+          ],
+          [
+            64,
+            90,
+            1470,
+            60,
+            [
+              90,
+              255,
+              420,
+              480,
+              520,
+              585,
+              645,
+              705,
+              765,
+              825,
+              885,
+              945,
+              1005,
+              1060,
+              1100,
+              1140,
+              1200,
+              1260,
+              1320,
+              1380,
+              1425,
+              1470
+            ]
+          ]
+        ]
+      }
     },
     "10_新興海傍街長-民光街中環五_I": {
       "opCode": 10,
@@ -1362,7 +1537,185 @@
         }
       ],
       "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
-      "date": "2025-08-22"
+      "date": "2025-08-22",
+      "timetables": {
+        "Ordinary": [
+          [
+            1,
+            390,
+            1410,
+            60,
+            [
+              390,
+              450,
+              510,
+              570,
+              630,
+              690,
+              750,
+              810,
+              870,
+              930,
+              990,
+              1050,
+              1110,
+              1170,
+              1230,
+              1290,
+              1350,
+              1410
+            ]
+          ],
+          [
+            62,
+            350,
+            1410,
+            60,
+            [
+              350,
+              400,
+              435,
+              470,
+              520,
+              600,
+              675,
+              735,
+              795,
+              855,
+              915,
+              975,
+              1035,
+              1100,
+              1170,
+              1230,
+              1290,
+              1350,
+              1410
+            ]
+          ],
+          [
+            64,
+            350,
+            1410,
+            60,
+            [
+              350,
+              400,
+              435,
+              470,
+              520,
+              600,
+              675,
+              735,
+              795,
+              855,
+              915,
+              975,
+              1035,
+              1100,
+              1170,
+              1230,
+              1290,
+              1350,
+              1410
+            ]
+          ]
+        ],
+        "Fast": [
+          [
+            1,
+            140,
+            1380,
+            60,
+            [
+              140,
+              310,
+              360,
+              420,
+              480,
+              540,
+              600,
+              660,
+              720,
+              780,
+              840,
+              900,
+              960,
+              1020,
+              1080,
+              1140,
+              1200,
+              1260,
+              1320,
+              1380
+            ]
+          ],
+          [
+            62,
+            140,
+            1425,
+            60,
+            [
+              140,
+              310,
+              380,
+              420,
+              465,
+              475,
+              490,
+              500,
+              540,
+              570,
+              645,
+              705,
+              765,
+              825,
+              885,
+              945,
+              990,
+              1005,
+              1060,
+              1140,
+              1200,
+              1260,
+              1320,
+              1380,
+              1425
+            ]
+          ],
+          [
+            64,
+            140,
+            1425,
+            60,
+            [
+              140,
+              310,
+              380,
+              420,
+              465,
+              475,
+              500,
+              540,
+              570,
+              645,
+              705,
+              765,
+              825,
+              885,
+              945,
+              1005,
+              1060,
+              1140,
+              1200,
+              1260,
+              1320,
+              1380,
+              1425
+            ]
+          ]
+        ]
+      }
     },
     "10_民光街中環六-大嶼山梅窩路_O": {
       "opCode": 10,
@@ -1377,7 +1730,8 @@
           "dayType": "mon_sat",
           "adult": 33.5,
           "child": 16.7,
-          "elderly": 16.7
+          "elderly": 16.7,
+          "journeyMin": 40
         },
         {
           "ticketType": "Single Journey",
@@ -1386,7 +1740,8 @@
           "dayType": "sun_ph",
           "adult": 48.5,
           "child": 24.2,
-          "elderly": 24.2
+          "elderly": 24.2,
+          "journeyMin": 40
         }
       ],
       "otherTickets": [
@@ -1515,7 +1870,8 @@
           "dayType": "mon_sat",
           "adult": 33.5,
           "child": 16.7,
-          "elderly": 16.7
+          "elderly": 16.7,
+          "journeyMin": 40
         },
         {
           "ticketType": "Single Journey",
@@ -1524,7 +1880,8 @@
           "dayType": "sun_ph",
           "adult": 48.5,
           "child": 24.2,
-          "elderly": 24.2
+          "elderly": 24.2,
+          "journeyMin": 40
         }
       ],
       "otherTickets": [
@@ -3124,7 +3481,50 @@
         }
       ],
       "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
-      "date": "2025-08-22"
+      "date": "2025-08-22",
+      "timetables": {
+        "Ordinary": [
+          [
+            65,
+            555,
+            555,
+            null,
+            [
+              555
+            ]
+          ]
+        ],
+        "Fast": [
+          [
+            62,
+            480,
+            1050,
+            105,
+            [
+              480,
+              540,
+              660,
+              765,
+              915,
+              1050
+            ]
+          ],
+          [
+            65,
+            480,
+            1050,
+            105,
+            [
+              480,
+              540,
+              660,
+              765,
+              915,
+              1050
+            ]
+          ]
+        ]
+      }
     },
     "10_大嶼山大澳海-屯門Ｄ泊位_I": {
       "opCode": 10,
@@ -3212,7 +3612,52 @@
         }
       ],
       "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
-      "date": "2025-08-22"
+      "date": "2025-08-22",
+      "timetables": {
+        "Ordinary": [
+          [
+            65,
+            660,
+            1020,
+            120,
+            [
+              660,
+              900,
+              1020
+            ]
+          ]
+        ],
+        "Fast": [
+          [
+            62,
+            570,
+            1140,
+            120,
+            [
+              570,
+              690,
+              840,
+              960,
+              1080,
+              1140
+            ]
+          ],
+          [
+            65,
+            570,
+            1140,
+            120,
+            [
+              570,
+              690,
+              840,
+              960,
+              1080,
+              1140
+            ]
+          ]
+        ]
+      }
     },
     "9_中環線_O": {
       "opCode": 9,
@@ -3501,6 +3946,84 @@
           "passengerRaw": "Freight (per 0.1 cubic metre)",
           "fare": 20.0,
           "csv": "ferry_c_hh_faretable_eng.csv:8"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_IICHCMUW_I": {
+      "opCode": 10,
+      "routeNo": "IICHCMUW",
+      "bound": "I",
+      "tdRouteName": "Mui Wo - Cheung Chau",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "adult": 16.3,
+          "child": 8.1,
+          "elderly": 8.1
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (per bicycle)",
+          "fare": 17.9,
+          "csv": "ferry_pc_mw_cmw_cc_faretable_eng.csv:36"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 94.8,
+          "csv": "ferry_pc_mw_cmw_cc_faretable_eng.csv:42"
+        }
+      ],
+      "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",
+      "date": "2025-08-22"
+    },
+    "10_IIMUWPEC_I": {
+      "opCode": 10,
+      "routeNo": "IIMUWPEC",
+      "bound": "I",
+      "tdRouteName": "Peng Chau - Mui Wo",
+      "classes": [
+        {
+          "ticketType": "Single Journey",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "adult": 16.3,
+          "child": 8.1,
+          "elderly": 8.1
+        }
+      ],
+      "otherTickets": [
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "passengerRaw": "Bicycle (per bicycle)",
+          "fare": 17.9,
+          "csv": "ferry_pc_mw_cmw_cc_faretable_eng.csv:32"
+        },
+        {
+          "ticketType": "other",
+          "name": "Ordinary",
+          "rawServiceDate": "",
+          "dayType": "daily",
+          "passengerRaw": "Freight (per cubic metre)",
+          "fare": 84.2,
+          "csv": "ferry_pc_mw_cmw_cc_faretable_eng.csv:38"
         }
       ],
       "source": "data.gov.hk hk-td-wcms_8-ferry-services-tt-ft",

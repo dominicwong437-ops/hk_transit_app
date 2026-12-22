@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 14,
-  "generatedAt": "2026-12-09T01:08:36Z",
+  "dataVersion": 15,
+  "generatedAt": "2026-12-22T02:54:52Z",
   "files": {
     "ferry_fares.json": {
       "url": "ferry_fares.json",
-      "sha256": "5ba8e3864e184fed63d3f7ec2c949aa064742a11833c9119d66b5fbd0191aa03",
-      "version": 3,
+      "sha256": "0d694c66c0754796c9a929cc3c145c9de0e9105928a217d69ecf2b64057ca80b",
+      "version": 4,
       "minAppSchema": 1
     },
     "bbi_rules_config.json": {
@@ -33,11 +33,17 @@
       "version": 1,
       "minAppSchema": 1
     },
+    "search_denylist.json": {
+      "url": "search_denylist.json",
+      "sha256": "18cafed27cb0d19b14dc3bb529ea7e125932e6066baff4325d8de7e7cff42ca6",
+      "version": 2,
+      "minAppSchema": 1
+    },
     "hk_transit_db.bin": {
       "url": "hk_transit_db.bin",
-      "sha256": "c4820366aa7428a9cc0ae81bafcd4443b9013cc2a03958f819c1231e473b07cc",
-      "size": 876858,
-      "version": 2,
+      "sha256": "a53416e19caf692a12be2286abc81a8e0d42555f9fc9653982433662217819ad",
+      "size": 1052826,
+      "version": 21,
       "minAppSchema": 2,
       "minAppVersion": "1.0.0"
     },
