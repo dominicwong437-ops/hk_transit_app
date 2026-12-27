@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 24,
-  "generatedAt": "2026-12-27T23:28:57Z",
+  "dataVersion": 25,
+  "generatedAt": "2026-12-27T23:31:44Z",
   "files": {
     "ferry_fares.json": {
       "url": "ferry_fares.json",
@@ -57,9 +57,9 @@
     },
     "route_geometries.bin": {
       "url": "route_geometries.bin",
-      "sha256": "66685378362a42e2959a26b258bfe7616f2c0d1458dca50cc8ce8141aaf7e5f8",
-      "size": 1642767,
-      "version": 3,
+      "sha256": "8cd728a206fabe2176d6a253669f62673460343862f9578af1e185616bd22486",
+      "size": 1642555,
+      "version": 4,
       "minAppSchema": 4,
       "minAppVersion": "1.0.0"
     },
