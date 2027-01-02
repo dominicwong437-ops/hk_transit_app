@@ -1,4 +1,4 @@
 {
   "keyId": "key-20261203-1730",
-  "signature": "PFz5FwCdgooXo1UB+O5idWkMXUU3FjC2PpRO9DWlgL4Dj6OwRIDC1pHmddjUr0rOmzhctJfoY0XHcIs4lgwCBA=="
+  "signature": "Y6lNAVSQKRtN6kb+6nLFb36QjMFaw9HCbiRHWih/wQ6YU2wXYhBcBnZyWlblU874ktRZla8alX1ZZeDx+G5yBQ=="
 }
